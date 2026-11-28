@@ -2946,7 +2946,7 @@
     }
   },
   "2026-11-28": {
-    "revision": 3,
+    "revision": 4,
     "items": {
       "fb6a79464a74": {
         "type": "improved",
@@ -2968,6 +2968,34 @@
         "text": "Tournament pages load faster.",
         "status": "published",
         "source": "release:91a7e95c8dc33a4c"
+      },
+      "9a74c86c0c1c": {
+        "type": "improved",
+        "area": "Tournaments",
+        "text": "New Tournament Awards and Final Standing design with prizes, Coins and items per place.",
+        "status": "published",
+        "source": "release:d67a480358a7ca1a"
+      },
+      "684ebcc402ff": {
+        "type": "new",
+        "area": "Tournaments",
+        "text": "Participation rewards and rewards for places beyond the top 3 are shown on the tournament page.",
+        "status": "published",
+        "source": "release:d67a480358a7ca1a"
+      },
+      "8cfe83e12792": {
+        "type": "new",
+        "area": "Tournaments",
+        "text": "Tournaments can reward every player who plays, plus Coins and items for places beyond the top 3.",
+        "status": "published",
+        "source": "release:d67a480358a7ca1a"
+      },
+      "124872ff7928": {
+        "type": "new",
+        "area": "Tournaments",
+        "text": "XMAS 2026 exclusive frame, banner and background for the XMAS 5v5 Random Cup.",
+        "status": "published",
+        "source": "release:d67a480358a7ca1a"
       }
     }
   }

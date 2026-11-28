@@ -3,11 +3,24 @@
   "days": [
     {
       "date": "2026-11-28",
-      "revision": 3,
+      "revision": 4,
       "title": "Patch Notes | November 28, 2026",
       "summary": "",
       "sections": {
-        "new": [],
+        "new": [
+          {
+            "area": "Tournaments",
+            "text": "Participation rewards and rewards for places beyond the top 3 are shown on the tournament page."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Tournaments can reward every player who plays, plus Coins and items for places beyond the top 3."
+          },
+          {
+            "area": "Tournaments",
+            "text": "XMAS 2026 exclusive frame, banner and background for the XMAS 5v5 Random Cup."
+          }
+        ],
         "improved": [
           {
             "area": "Profiles",
@@ -16,6 +29,10 @@
           {
             "area": "Tournaments",
             "text": "Tournament pages load faster."
+          },
+          {
+            "area": "Tournaments",
+            "text": "New Tournament Awards and Final Standing design with prizes, Coins and items per place."
           }
         ],
         "fixed": [
