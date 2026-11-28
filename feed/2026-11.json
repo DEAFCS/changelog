@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-11-28",
-      "revision": 4,
+      "revision": 5,
       "title": "Patch Notes | November 28, 2026",
       "summary": "",
       "sections": {
@@ -33,6 +33,10 @@
           {
             "area": "Tournaments",
             "text": "New Tournament Awards and Final Standing design with prizes, Coins and items per place."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends."
           }
         ],
         "fixed": [

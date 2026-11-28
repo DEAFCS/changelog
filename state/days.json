@@ -2946,7 +2946,7 @@
     }
   },
   "2026-11-28": {
-    "revision": 4,
+    "revision": 5,
     "items": {
       "fb6a79464a74": {
         "type": "improved",
@@ -2996,6 +2996,13 @@
         "text": "XMAS 2026 exclusive frame, banner and background for the XMAS 5v5 Random Cup.",
         "status": "published",
         "source": "release:d67a480358a7ca1a"
+      },
+      "cea95b2ae6e7": {
+        "type": "improved",
+        "area": "Tournaments",
+        "text": "Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends.",
+        "status": "published",
+        "source": "release:e86e3edc0e523d34"
       }
     }
   }

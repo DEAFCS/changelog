@@ -15,6 +15,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Profiles:** Opening duel stats load faster.
 - **Tournaments:** Tournament pages load faster.
 - **Tournaments:** New Tournament Awards and Final Standing design with prizes, Coins and items per place.
+- **Tournaments:** Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends.
 
 ### Fixed
 
