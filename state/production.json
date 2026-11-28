@@ -5,7 +5,8 @@
   },
   "api": {
     "commit": "adc5d5b04086031d3e138710b1f8743f0ee323c8",
-    "since": "2026-11-28T20:21:11.519Z"
+    "since": null,
+    "unusableSince": "2026-11-28T21:31:09.873Z"
   },
   "checkedOn": "2026-11-28"
 }
