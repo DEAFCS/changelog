@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-11-28",
-      "revision": 6,
+      "revision": 7,
       "title": "Patch Notes | November 28, 2026",
       "summary": "",
       "sections": {
@@ -55,6 +55,10 @@
           {
             "area": "Accounts",
             "text": "An expired login now signs you out cleanly instead of leaving notifications, friends and lobbies quietly failing."
+          },
+          {
+            "area": "Profiles",
+            "text": "Avatars with the XMAS 2026 Frame show at full size again."
           }
         ]
       }

@@ -23,6 +23,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Accounts:** An expired login now signs you out cleanly instead of leaving notifications, friends and lobbies quietly failing.
+- **Profiles:** Avatars with the XMAS 2026 Frame show at full size again.
 
 ## Patch Notes | November 27, 2026
 

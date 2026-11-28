@@ -2946,7 +2946,7 @@
     }
   },
   "2026-11-28": {
-    "revision": 6,
+    "revision": 7,
     "items": {
       "fb6a79464a74": {
         "type": "improved",
@@ -3024,6 +3024,13 @@
         "text": "The XMAS 2026 Frame is slimmer and no longer covers neighbouring players.",
         "status": "published",
         "source": "release:79e2e18d4fcb72d4"
+      },
+      "c3e2513c6ce3": {
+        "type": "fixed",
+        "area": "Profiles",
+        "text": "Avatars with the XMAS 2026 Frame show at full size again.",
+        "status": "published",
+        "source": "release:64db84fbadce8611"
       }
     }
   }
