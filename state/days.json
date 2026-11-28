@@ -2946,7 +2946,7 @@
     }
   },
   "2026-11-28": {
-    "revision": 5,
+    "revision": 6,
     "items": {
       "fb6a79464a74": {
         "type": "improved",
@@ -3003,6 +3003,27 @@
         "text": "Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends.",
         "status": "published",
         "source": "release:e86e3edc0e523d34"
+      },
+      "70d5ebe75bdb": {
+        "type": "improved",
+        "area": "Tournaments",
+        "text": "Click a cosmetic reward to see a large preview of it.",
+        "status": "published",
+        "source": "release:79e2e18d4fcb72d4"
+      },
+      "fa4efa7ab14f": {
+        "type": "improved",
+        "area": "Tournaments",
+        "text": "The registration panel now shows the exact reason you can't join, including when your ban ends in your local time.",
+        "status": "published",
+        "source": "release:79e2e18d4fcb72d4"
+      },
+      "4e7b11a8cb1e": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "The XMAS 2026 Frame is slimmer and no longer covers neighbouring players.",
+        "status": "published",
+        "source": "release:79e2e18d4fcb72d4"
       }
     }
   }

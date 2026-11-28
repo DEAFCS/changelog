@@ -16,6 +16,9 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Tournaments:** Tournament pages load faster.
 - **Tournaments:** New Tournament Awards and Final Standing design with prizes, Coins and items per place.
 - **Tournaments:** Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends.
+- **Tournaments:** Click a cosmetic reward to see a large preview of it.
+- **Tournaments:** The registration panel now shows the exact reason you can't join, including when your ban ends in your local time.
+- **Profiles:** The XMAS 2026 Frame is slimmer and no longer covers neighbouring players.
 
 ### Fixed
 

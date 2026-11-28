@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-11-28",
-      "revision": 5,
+      "revision": 6,
       "title": "Patch Notes | November 28, 2026",
       "summary": "",
       "sections": {
@@ -37,6 +37,18 @@
           {
             "area": "Tournaments",
             "text": "Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Click a cosmetic reward to see a large preview of it."
+          },
+          {
+            "area": "Tournaments",
+            "text": "The registration panel now shows the exact reason you can't join, including when your ban ends in your local time."
+          },
+          {
+            "area": "Profiles",
+            "text": "The XMAS 2026 Frame is slimmer and no longer covers neighbouring players."
           }
         ],
         "fixed": [

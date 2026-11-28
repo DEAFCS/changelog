@@ -3,7 +3,7 @@
     {
       "month": "2026-11",
       "days": 26,
-      "hash": "78f16d33ad3a9323"
+      "hash": "93eafbfdfbcc57ea"
     }
   ],
   "areas": [
@@ -55,7 +55,7 @@
   ],
   "latest": {
     "date": "2026-11-28",
-    "revision": 5
+    "revision": 6
   },
   "monitoredOn": "2026-11-28"
 }
