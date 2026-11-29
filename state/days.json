@@ -3033,5 +3033,73 @@
         "source": "release:64db84fbadce8611"
       }
     }
+  },
+  "2026-11-29": {
+    "revision": 1,
+    "items": {
+      "9f4ab84812be": {
+        "type": "fixed",
+        "area": "Career",
+        "text": "Settings and the Career page no longer say Career is in testing.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "86c11af61449": {
+        "type": "fixed",
+        "area": "Profiles",
+        "text": "The Title tooltip in the profile header shows how the Title is earned again.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "12d060c10fef": {
+        "type": "fixed",
+        "area": "Matchmaking",
+        "text": "Region settings are fully translated into Russian and Ukrainian, with clearer wording.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "d1e4f4bae785": {
+        "type": "fixed",
+        "area": "Profiles",
+        "text": "Inventory shows in your language in the menu and on profiles.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "5a5356494488": {
+        "type": "improved",
+        "area": "Welcome",
+        "text": "The Welcome page is now available in Russian and Ukrainian.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "87f5ba488ce1": {
+        "type": "new",
+        "area": "Welcome",
+        "text": "Visitors can pick English, Português, Español, Русский or Українська with the new language button.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "97487344b22f": {
+        "type": "improved",
+        "area": "Welcome",
+        "text": "First-time visitors see DEAFCS in Portuguese, Spanish, Russian or Ukrainian when that is their browser language.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "254b96425527": {
+        "type": "improved",
+        "area": "Welcome",
+        "text": "The Welcome page is now available in Portuguese and Spanish.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      },
+      "c2d29d3138de": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "A new account keeps the language you picked before signing in.",
+        "status": "published",
+        "source": "release:ee10579df6841767"
+      }
+    }
   }
 }

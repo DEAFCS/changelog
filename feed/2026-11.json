@@ -2,6 +2,56 @@
   "month": "2026-11",
   "days": [
     {
+      "date": "2026-11-29",
+      "revision": 1,
+      "title": "Patch Notes | November 29, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Welcome",
+            "text": "Visitors can pick English, Português, Español, Русский or Українська with the new language button."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Welcome",
+            "text": "The Welcome page is now available in Russian and Ukrainian."
+          },
+          {
+            "area": "Welcome",
+            "text": "First-time visitors see DEAFCS in Portuguese, Spanish, Russian or Ukrainian when that is their browser language."
+          },
+          {
+            "area": "Welcome",
+            "text": "The Welcome page is now available in Portuguese and Spanish."
+          },
+          {
+            "area": "Profiles",
+            "text": "A new account keeps the language you picked before signing in."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Career",
+            "text": "Settings and the Career page no longer say Career is in testing."
+          },
+          {
+            "area": "Profiles",
+            "text": "The Title tooltip in the profile header shows how the Title is earned again."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "Region settings are fully translated into Russian and Ukrainian, with clearer wording."
+          },
+          {
+            "area": "Profiles",
+            "text": "Inventory shows in your language in the menu and on profiles."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-11-28",
       "revision": 7,
       "title": "Patch Notes | November 28, 2026",

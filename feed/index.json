@@ -2,8 +2,8 @@
   "months": [
     {
       "month": "2026-11",
-      "days": 26,
-      "hash": "d128dc9d3f64610d"
+      "days": 27,
+      "hash": "2f4ac2522c2e61e3"
     }
   ],
   "areas": [
@@ -54,8 +54,8 @@
     "Welcome"
   ],
   "latest": {
-    "date": "2026-11-28",
-    "revision": 7
+    "date": "2026-11-29",
+    "revision": 1
   },
   "monitoredOn": "2026-11-29"
 }
