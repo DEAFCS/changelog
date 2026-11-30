@@ -3103,7 +3103,7 @@
     }
   },
   "2026-11-30": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "df2d4e822caf": {
         "type": "fixed",
@@ -3111,6 +3111,13 @@
         "text": "Players who tried to join a server that would not let them in are no longer banned as no-shows.",
         "status": "published",
         "source": "release:43c79e51bd2f1af0"
+      },
+      "c2f3b37c2b77": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Downloaded server logs now include every server the match ran on, also after a reboot.",
+        "status": "published",
+        "source": "release:6d0ef9eabb8893eb"
       }
     }
   }
