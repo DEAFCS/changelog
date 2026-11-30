@@ -4,6 +4,11 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 ## Patch Notes | November 30, 2026
 
+### New
+
+- **Replay:** Mini Dust 2 now has a 3D view.
+- **Players:** See where verified DEAFCS players live with an interactive globe and country ranking on the Players page.
+
 ### Improved
 
 - **Matches:** Downloaded server logs now include every server the match ran on, also after a reboot.

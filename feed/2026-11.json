@@ -3,11 +3,20 @@
   "days": [
     {
       "date": "2026-11-30",
-      "revision": 3,
+      "revision": 4,
       "title": "Patch Notes | November 30, 2026",
       "summary": "",
       "sections": {
-        "new": [],
+        "new": [
+          {
+            "area": "Replay",
+            "text": "Mini Dust 2 now has a 3D view."
+          },
+          {
+            "area": "Players",
+            "text": "See where verified DEAFCS players live with an interactive globe and country ranking on the Players page."
+          }
+        ],
         "improved": [
           {
             "area": "Matches",

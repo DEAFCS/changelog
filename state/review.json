@@ -303,6 +303,20 @@
       "held": 1,
       "issue": 25,
       "issuedAt": "2026-11-29T23:31:21Z"
+    },
+    "2eaefdd9a7624c55": {
+      "date": "2026-11-30",
+      "verifiedAt": "2026-11-30T16:11:13Z",
+      "ranges": [
+        {
+          "side": "web",
+          "from": "0a68a85f8ec57546aa1ef3d372b11f4b3a8a500a",
+          "to": "3f4efd393c80f1a386722c10602bb197eab05b86"
+        }
+      ],
+      "held": 4,
+      "issue": 26,
+      "issuedAt": "2026-11-30T16:11:31Z"
     }
   }
 }
