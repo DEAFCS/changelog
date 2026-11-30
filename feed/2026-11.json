@@ -2,6 +2,22 @@
   "month": "2026-11",
   "days": [
     {
+      "date": "2026-11-30",
+      "revision": 1,
+      "title": "Patch Notes | November 30, 2026",
+      "summary": "",
+      "sections": {
+        "new": [],
+        "improved": [],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "Players who tried to join a server that would not let them in are no longer banned as no-shows."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-11-29",
       "revision": 1,
       "title": "Patch Notes | November 29, 2026",

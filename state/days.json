@@ -3101,5 +3101,17 @@
         "source": "release:ee10579df6841767"
       }
     }
+  },
+  "2026-11-30": {
+    "revision": 1,
+    "items": {
+      "df2d4e822caf": {
+        "type": "fixed",
+        "area": "Matches",
+        "text": "Players who tried to join a server that would not let them in are no longer banned as no-shows.",
+        "status": "published",
+        "source": "release:43c79e51bd2f1af0"
+      }
+    }
   }
 }

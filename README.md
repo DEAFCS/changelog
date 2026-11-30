@@ -2,6 +2,12 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | November 30, 2026
+
+### Fixed
+
+- **Matches:** Players who tried to join a server that would not let them in are no longer banned as no-shows.
+
 ## Patch Notes | November 29, 2026
 
 ### New
@@ -303,14 +309,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Matches:** The scoreboard shows again during the veto, warmup and live match.
-
-## Patch Notes | November 14, 2026
-
-### Fixed
-
-- **Matches:** Recent matches in the Chat Hub show your ELO and its change on one line.
-- **Matches:** The Quick Overview of a reported match no longer overlaps team names and the score.
-- **Branding:** The site logo and DEAFCS names now show DEAFCS in every language.
-- **Tournaments:** Bracket previews now show the correct best-of for the Grand Final.
 
 Older days are in [entries](entries).
