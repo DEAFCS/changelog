@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-11-30",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | November 30, 2026",
       "summary": "",
       "sections": {
@@ -12,6 +12,10 @@
           {
             "area": "Matches",
             "text": "Downloaded server logs now include every server the match ran on, also after a reboot."
+          },
+          {
+            "area": "Maps",
+            "text": "Our sound-free maps are shown by their map name, without \"DEAFCS\" in front."
           }
         ],
         "fixed": [

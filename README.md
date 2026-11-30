@@ -7,6 +7,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Improved
 
 - **Matches:** Downloaded server logs now include every server the match ran on, also after a reboot.
+- **Maps:** Our sound-free maps are shown by their map name, without "DEAFCS" in front.
 
 ### Fixed
 

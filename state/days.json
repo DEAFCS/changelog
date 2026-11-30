@@ -3103,7 +3103,7 @@
     }
   },
   "2026-11-30": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "df2d4e822caf": {
         "type": "fixed",
@@ -3118,6 +3118,13 @@
         "text": "Downloaded server logs now include every server the match ran on, also after a reboot.",
         "status": "published",
         "source": "release:6d0ef9eabb8893eb"
+      },
+      "56e9badce512": {
+        "type": "improved",
+        "area": "Maps",
+        "text": "Our sound-free maps are shown by their map name, without \"DEAFCS\" in front.",
+        "status": "published",
+        "source": "release:08d2db866d35bea5"
       }
     }
   }
