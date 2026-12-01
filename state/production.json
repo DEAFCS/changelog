@@ -1,11 +1,15 @@
 {
   "web": {
     "commit": "3f4efd393c80f1a386722c10602bb197eab05b86",
-    "since": "2026-11-30T16:01:13.009Z"
+    "since": null,
+    "unusableSince": "2026-12-01T08:01:11.215Z"
   },
   "api": {
     "commit": "af2fdbe6146457531048248bf83bef20c99d9de0",
     "since": "2026-12-01T07:51:11.240Z"
   },
-  "checkedOn": "2026-12-01"
+  "checkedOn": "2026-12-01",
+  "alerted": [
+    "web: production doesn't report a full commit (none)"
+  ]
 }

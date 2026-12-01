@@ -317,6 +317,20 @@
       "held": 4,
       "issue": 26,
       "issuedAt": "2026-11-30T16:11:31Z"
+    },
+    "4860157db096b0d7": {
+      "date": "2026-12-01",
+      "verifiedAt": "2026-12-01T08:01:11Z",
+      "ranges": [
+        {
+          "side": "api",
+          "from": "0bc0dcb293b47d471a4606a5b7d8e42c2f954ccc",
+          "to": "af2fdbe6146457531048248bf83bef20c99d9de0"
+        }
+      ],
+      "held": 1,
+      "issue": 27,
+      "issuedAt": "2026-12-01T08:01:14Z"
     }
   }
 }
