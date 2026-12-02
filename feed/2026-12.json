@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-02",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 2, 2026",
       "summary": "",
       "sections": {
@@ -15,6 +15,22 @@
           {
             "area": "Utility",
             "text": "Cobblestone radar, and Map Pools says when a map has none."
+          },
+          {
+            "area": "Moderation",
+            "text": "Staff Workspace 2.1 with one sanction dialog, Information messages and a cleaner sanction history."
+          },
+          {
+            "area": "Moderation",
+            "text": "Staff can warn or ban from Global Chat, a profile or a match using the violation catalogue, and it counts for escalation."
+          },
+          {
+            "area": "Moderation",
+            "text": "Staff can add a website chat mute to a sanction."
+          },
+          {
+            "area": "Moderation",
+            "text": "Staff can send a player an Information message."
           }
         ],
         "improved": [
@@ -45,6 +61,14 @@
           {
             "area": "Matchmaking",
             "text": "Players whose ban starts after their current match can no longer join a new match or tournament in the meantime."
+          },
+          {
+            "area": "Profiles",
+            "text": "The Sanctions panel shows active sanctions first and the history newest first."
+          },
+          {
+            "area": "Moderation",
+            "text": "Moderators and organizers can mute in website chat for up to 30 days, and a longer mute extends the current one instead of failing."
           }
         ],
         "fixed": [

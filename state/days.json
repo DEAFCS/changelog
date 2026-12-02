@@ -3143,7 +3143,7 @@
     }
   },
   "2026-12-02": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "377c03a8efa4": {
         "type": "improved",
@@ -3242,6 +3242,48 @@
         "text": "Whether a player accepted the Terms is no longer visible to other players.",
         "status": "published",
         "source": "release:00dee9af208620ea"
+      },
+      "15eb39c39def": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Staff Workspace 2.1 with one sanction dialog, Information messages and a cleaner sanction history.",
+        "status": "published",
+        "source": "release:9f28b977c15cc510"
+      },
+      "5d9073b0425f": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "The Sanctions panel shows active sanctions first and the history newest first.",
+        "status": "published",
+        "source": "release:9f28b977c15cc510"
+      },
+      "f91b7bedffbe": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Staff can warn or ban from Global Chat, a profile or a match using the violation catalogue, and it counts for escalation.",
+        "status": "published",
+        "source": "release:9f28b977c15cc510"
+      },
+      "ae84dd4748a6": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Staff can add a website chat mute to a sanction.",
+        "status": "published",
+        "source": "release:9f28b977c15cc510"
+      },
+      "9556cb66d7bd": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Staff can send a player an Information message.",
+        "status": "published",
+        "source": "release:9f28b977c15cc510"
+      },
+      "8ab323eeadeb": {
+        "type": "improved",
+        "area": "Moderation",
+        "text": "Moderators and organizers can mute in website chat for up to 30 days, and a longer mute extends the current one instead of failing.",
+        "status": "published",
+        "source": "release:9f28b977c15cc510"
       }
     }
   }

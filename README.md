@@ -8,6 +8,10 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 - **Utility:** A Utility switch on Map Pools picks the library's maps.
 - **Utility:** Cobblestone radar, and Map Pools says when a map has none.
+- **Moderation:** Staff Workspace 2.1 with one sanction dialog, Information messages and a cleaner sanction history.
+- **Moderation:** Staff can warn or ban from Global Chat, a profile or a match using the violation catalogue, and it counts for escalation.
+- **Moderation:** Staff can add a website chat mute to a sanction.
+- **Moderation:** Staff can send a player an Information message.
 
 ### Improved
 
@@ -18,6 +22,8 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Profiles:** Your sanction history now shows how long each ban was given for.
 - **Matches:** A ban decided during your match now starts after the match ends, so matches are no longer interrupted.
 - **Matchmaking:** Players whose ban starts after their current match can no longer join a new match or tournament in the meantime.
+- **Profiles:** The Sanctions panel shows active sanctions first and the history newest first.
+- **Moderation:** Moderators and organizers can mute in website chat for up to 30 days, and a longer mute extends the current one instead of failing.
 
 ### Fixed
 
