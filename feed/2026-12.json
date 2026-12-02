@@ -1,0 +1,35 @@
+{
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "revision": 1,
+      "title": "Patch Notes | December 2, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Utility",
+            "text": "A Utility switch on Map Pools picks the library's maps."
+          },
+          {
+            "area": "Utility",
+            "text": "Cobblestone radar, and Map Pools says when a map has none."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Profiles",
+            "text": "You can now see your own warnings, past bans and abandoned matches on your profile."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "Old matches show the maps their veto had, not today's pool."
+          }
+        ]
+      }
+    }
+  ]
+}

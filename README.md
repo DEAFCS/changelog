@@ -2,6 +2,21 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 2, 2026
+
+### New
+
+- **Utility:** A Utility switch on Map Pools picks the library's maps.
+- **Utility:** Cobblestone radar, and Map Pools says when a map has none.
+
+### Improved
+
+- **Profiles:** You can now see your own warnings, past bans and abandoned matches on your profile.
+
+### Fixed
+
+- **Matches:** Old matches show the maps their veto had, not today's pool.
+
 ## Patch Notes | November 30, 2026
 
 ### New
@@ -303,21 +318,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Matchmaking:** All modes, including Pro, now appear together on the Play page.
-
-## Patch Notes | November 15, 2026
-
-### New
-
-- **Profiles:** Choose which of your teams shows on your profile.
-
-### Improved
-
-- **Matches:** Scoreboards show every player who actually played, including substitutes.
-- **Matches:** Statistics panels show only the players who actually played, including substitutes.
-- **Tournaments:** Only admins and the tournament's organizers can change players during a match.
-
-### Fixed
-
-- **Matches:** The scoreboard shows again during the veto, warmup and live match.
 
 Older days are in [entries](entries).

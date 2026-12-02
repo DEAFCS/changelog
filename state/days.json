@@ -3141,5 +3141,38 @@
         "source": "release:2eaefdd9a7624c55"
       }
     }
+  },
+  "2026-12-02": {
+    "revision": 1,
+    "items": {
+      "377c03a8efa4": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "You can now see your own warnings, past bans and abandoned matches on your profile.",
+        "status": "published",
+        "source": "release:b89ac59c7c2e79cf"
+      },
+      "210cb4d7510d": {
+        "type": "new",
+        "area": "Utility",
+        "text": "A Utility switch on Map Pools picks the library's maps.",
+        "status": "published",
+        "source": "release:b89ac59c7c2e79cf"
+      },
+      "6ca39f0b987f": {
+        "type": "new",
+        "area": "Utility",
+        "text": "Cobblestone radar, and Map Pools says when a map has none.",
+        "status": "published",
+        "source": "release:b89ac59c7c2e79cf"
+      },
+      "12f2b2f9bcdb": {
+        "type": "fixed",
+        "area": "Matches",
+        "text": "Old matches show the maps their veto had, not today's pool.",
+        "status": "published",
+        "source": "release:b89ac59c7c2e79cf"
+      }
+    }
   }
 }
