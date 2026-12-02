@@ -3,7 +3,7 @@
     {
       "month": "2026-12",
       "days": 1,
-      "hash": "c747f0be38222355"
+      "hash": "b2de56a84581ac64"
     },
     {
       "month": "2026-11",
@@ -32,6 +32,7 @@
     "Maps",
     "Matches",
     "Matchmaking",
+    "Moderation",
     "Navigation",
     "News",
     "Notifications",
@@ -56,12 +57,13 @@
     "Tournaments",
     "Utility",
     "Utility Library",
+    "Verification",
     "Watch",
     "Welcome"
   ],
   "latest": {
     "date": "2026-12-02",
-    "revision": 1
+    "revision": 2
   },
   "monitoredOn": "2026-12-02"
 }

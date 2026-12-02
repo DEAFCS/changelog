@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-02",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 2, 2026",
       "summary": "",
       "sections": {
@@ -21,12 +21,52 @@
           {
             "area": "Profiles",
             "text": "You can now see your own warnings, past bans and abandoned matches on your profile."
+          },
+          {
+            "area": "Matches",
+            "text": "Reporting a player now offers five clear categories, each with a short description."
+          },
+          {
+            "area": "Verification",
+            "text": "The verification form now asks how you found out about DEAFCS."
+          },
+          {
+            "area": "Matches",
+            "text": "When staff decide on your player report, you get a clear reply in your language."
+          },
+          {
+            "area": "Profiles",
+            "text": "Your sanction history now shows how long each ban was given for."
+          },
+          {
+            "area": "Matches",
+            "text": "A ban decided during your match now starts after the match ends, so matches are no longer interrupted."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "Players whose ban starts after their current match can no longer join a new match or tournament in the meantime."
           }
         ],
         "fixed": [
           {
             "area": "Matches",
             "text": "Old matches show the maps their veto had, not today's pool."
+          },
+          {
+            "area": "Navigation",
+            "text": "Going back to a list keeps your place instead of jumping to the top."
+          },
+          {
+            "area": "Chat",
+            "text": "The Mute action in website chat works again for staff."
+          },
+          {
+            "area": "Moderation",
+            "text": "A ban staff were not allowed to give no longer blocks a player who is in a match."
+          },
+          {
+            "area": "Profiles",
+            "text": "Whether a player accepted the Terms is no longer visible to other players."
           }
         ]
       }

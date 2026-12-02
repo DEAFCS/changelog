@@ -3143,7 +3143,7 @@
     }
   },
   "2026-12-02": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "377c03a8efa4": {
         "type": "improved",
@@ -3172,6 +3172,76 @@
         "text": "Old matches show the maps their veto had, not today's pool.",
         "status": "published",
         "source": "release:b89ac59c7c2e79cf"
+      },
+      "393ac1382fec": {
+        "type": "fixed",
+        "area": "Navigation",
+        "text": "Going back to a list keeps your place instead of jumping to the top.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "aac03c5df06c": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Reporting a player now offers five clear categories, each with a short description.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "76ee67ad6854": {
+        "type": "improved",
+        "area": "Verification",
+        "text": "The verification form now asks how you found out about DEAFCS.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "e623d61ab585": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "When staff decide on your player report, you get a clear reply in your language.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "85d720b3cd62": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "Your sanction history now shows how long each ban was given for.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "4bdabbd75707": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "A ban decided during your match now starts after the match ends, so matches are no longer interrupted.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "c98f63fee003": {
+        "type": "fixed",
+        "area": "Chat",
+        "text": "The Mute action in website chat works again for staff.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "099130a4dcef": {
+        "type": "improved",
+        "area": "Matchmaking",
+        "text": "Players whose ban starts after their current match can no longer join a new match or tournament in the meantime.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "e8cb5339580f": {
+        "type": "fixed",
+        "area": "Moderation",
+        "text": "A ban staff were not allowed to give no longer blocks a player who is in a match.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
+      },
+      "917a77c161b7": {
+        "type": "fixed",
+        "area": "Profiles",
+        "text": "Whether a player accepted the Terms is no longer visible to other players.",
+        "status": "published",
+        "source": "release:00dee9af208620ea"
       }
     }
   }
