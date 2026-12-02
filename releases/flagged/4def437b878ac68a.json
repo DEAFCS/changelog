@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "verified": true,
+  "verifiedAt": "2026-12-02T14:31:12Z",
+  "web": {
+    "to": "ccc252dd39ac8bf994b179e8c66ea58e8d028d2e"
+  },
+  "api": {
+    "to": "c9514f71c7db0f1c1eb98ce486dc6b8b6268f5d3"
+  },
+  "id": "4def437b878ac68a",
+  "flagged": {
+    "reason": "api: the new production commit is diverged of the previous one"
+  }
+}
