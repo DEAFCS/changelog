@@ -2,6 +2,32 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-03",
+      "revision": 1,
+      "title": "Patch Notes | December 3, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Moderation",
+            "text": "Administrators can set a custom ban length for critical violations."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Moderation",
+            "text": "Escalation stages now go down one at a time after clean periods instead of resetting all at once."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Moderation",
+            "text": "A second sanction issued right after a warning now counts that warning."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-02",
       "revision": 3,
       "title": "Patch Notes | December 2, 2026",

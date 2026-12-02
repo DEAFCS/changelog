@@ -3286,5 +3286,31 @@
         "source": "release:9f28b977c15cc510"
       }
     }
+  },
+  "2026-12-03": {
+    "revision": 1,
+    "items": {
+      "e05d9bd63489": {
+        "type": "fixed",
+        "area": "Moderation",
+        "text": "A second sanction issued right after a warning now counts that warning.",
+        "status": "published",
+        "source": "release:851193ec5b769fa4"
+      },
+      "3fdc695857d5": {
+        "type": "improved",
+        "area": "Moderation",
+        "text": "Escalation stages now go down one at a time after clean periods instead of resetting all at once.",
+        "status": "published",
+        "source": "release:851193ec5b769fa4"
+      },
+      "ae802ecf9466": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Administrators can set a custom ban length for critical violations.",
+        "status": "published",
+        "source": "release:851193ec5b769fa4"
+      }
+    }
   }
 }

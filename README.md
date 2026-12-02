@@ -2,6 +2,20 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 3, 2026
+
+### New
+
+- **Moderation:** Administrators can set a custom ban length for critical violations.
+
+### Improved
+
+- **Moderation:** Escalation stages now go down one at a time after clean periods instead of resetting all at once.
+
+### Fixed
+
+- **Moderation:** A second sanction issued right after a warning now counts that warning.
+
 ## Patch Notes | December 2, 2026
 
 ### New
@@ -321,18 +335,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Live streams:** staff can switch a running broadcast to another live match from the match page.
 - **Highlights:** Best Round highlights show the right number of kills.
 - **Profiles:** The Cancelled badge in Recent matches is no longer cut off.
-
-## Patch Notes | November 16, 2026
-
-### Improved
-
-- **Teams:** The teams list now sorts by rating, highest first, by default.
-- **Profiles:** Edit Player is more compact and shows your roster image in a team lineup preview.
-- **Profiles:** Account Settings is easier to scan, and you can change your avatar there.
-- **Profiles:** Edit Player explains your avatar and roster image in simple words.
-
-### Fixed
-
-- **Matchmaking:** All modes, including Pro, now appear together on the Play page.
 
 Older days are in [entries](entries).
