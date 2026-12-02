@@ -1,11 +1,11 @@
 {
   "web": {
-    "commit": "ccc252dd39ac8bf994b179e8c66ea58e8d028d2e",
-    "since": "2026-12-02T14:21:12.765Z"
+    "commit": "5548bab3b3fa1d79bcc11af3c57d57f8eacb04c3",
+    "since": "2026-12-02T21:21:13.682Z"
   },
   "api": {
-    "commit": "c9514f71c7db0f1c1eb98ce486dc6b8b6268f5d3",
-    "since": "2026-12-02T14:11:12.302Z"
+    "commit": "585447242bfb16a413b202e8bf826cba9f8ee278",
+    "since": "2026-12-02T21:21:13.682Z"
   },
   "checkedOn": "2026-12-02"
 }
