@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-03",
-      "revision": 3,
+      "revision": 4,
       "title": "Patch Notes | December 3, 2026",
       "summary": "",
       "sections": {
@@ -29,6 +29,18 @@
           {
             "area": "Verification",
             "text": "Applications waiting for a player reply close automatically after the configured number of days."
+          },
+          {
+            "area": "Staff",
+            "text": "Moderation badges count only cases waiting on staff."
+          },
+          {
+            "area": "Verification",
+            "text": "Waiting on staff or player now changes automatically with each reply."
+          },
+          {
+            "area": "Staff",
+            "text": "Notifications disappear once staff reply to a support request or verification application."
           }
         ],
         "fixed": [

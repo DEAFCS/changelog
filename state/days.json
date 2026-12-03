@@ -3288,7 +3288,7 @@
     }
   },
   "2026-12-03": {
-    "revision": 3,
+    "revision": 4,
     "items": {
       "e05d9bd63489": {
         "type": "fixed",
@@ -3359,6 +3359,27 @@
         "text": "Notifications for resolved reports, support requests and verification applications disappear automatically.",
         "status": "published",
         "source": "release:ba008434ccf7bb42"
+      },
+      "fc634c2ccafc": {
+        "type": "improved",
+        "area": "Staff",
+        "text": "Moderation badges count only cases waiting on staff.",
+        "status": "published",
+        "source": "release:e165687c638fa865"
+      },
+      "3b3ebf6e76cf": {
+        "type": "improved",
+        "area": "Verification",
+        "text": "Waiting on staff or player now changes automatically with each reply.",
+        "status": "published",
+        "source": "release:e165687c638fa865"
+      },
+      "eac31b215bf9": {
+        "type": "improved",
+        "area": "Staff",
+        "text": "Notifications disappear once staff reply to a support request or verification application.",
+        "status": "published",
+        "source": "release:e165687c638fa865"
       }
     }
   }
