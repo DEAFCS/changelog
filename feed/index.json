@@ -2,8 +2,8 @@
   "months": [
     {
       "month": "2026-12",
-      "days": 2,
-      "hash": "bcae993fbc41e9b6"
+      "days": 3,
+      "hash": "a38a1681bc267334"
     },
     {
       "month": "2026-11",
@@ -44,6 +44,7 @@
     "Public Servers",
     "Replay",
     "Rules",
+    "Sanctions",
     "Search",
     "Seasons",
     "Servers",
@@ -63,8 +64,8 @@
     "Welcome"
   ],
   "latest": {
-    "date": "2026-12-03",
-    "revision": 4
+    "date": "2026-12-04",
+    "revision": 1
   },
   "monitoredOn": "2026-12-03"
 }

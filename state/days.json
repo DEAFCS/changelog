@@ -3382,5 +3382,45 @@
         "source": "release:e165687c638fa865"
       }
     }
+  },
+  "2026-12-04": {
+    "revision": 1,
+    "items": {
+      "eedbd3337bda": {
+        "type": "fixed",
+        "area": "Sanctions",
+        "text": "Your own sanctions show a warning replaced by a ban as Superseded.",
+        "status": "published",
+        "source": "release:15774303e0c1e408"
+      },
+      "810e6e65e437": {
+        "type": "fixed",
+        "area": "Teams",
+        "text": "The next and last match lines in Your Teams no longer overlap in long languages.",
+        "status": "published",
+        "source": "release:15774303e0c1e408"
+      },
+      "3d786b3ef2ef": {
+        "type": "fixed",
+        "area": "Navigation",
+        "text": "The Install App button no longer overlaps the icons next to it.",
+        "status": "published",
+        "source": "release:15774303e0c1e408"
+      },
+      "0f3196ffc93b": {
+        "type": "new",
+        "area": "Streams",
+        "text": "Administrators can start or switch a Community stream from the match info bar.",
+        "status": "published",
+        "source": "release:15774303e0c1e408"
+      },
+      "e6ccf7ec2040": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "New roster photos are checked by an administrator before they appear.",
+        "status": "published",
+        "source": "release:15774303e0c1e408"
+      }
+    }
   }
 }

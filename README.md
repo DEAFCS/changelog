@@ -2,6 +2,22 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 4, 2026
+
+### New
+
+- **Streams:** Administrators can start or switch a Community stream from the match info bar.
+
+### Improved
+
+- **Profiles:** New roster photos are checked by an administrator before they appear.
+
+### Fixed
+
+- **Sanctions:** Your own sanctions show a warning replaced by a ban as Superseded.
+- **Teams:** The next and last match lines in Your Teams no longer overlap in long languages.
+- **Navigation:** The Install App button no longer overlaps the icons next to it.
+
 ## Patch Notes | December 3, 2026
 
 ### New
@@ -325,25 +341,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Profiles:** The Badges section no longer shows an extra arrow, and is hidden until a player earns a badge.
-
-## Patch Notes | November 17, 2026
-
-### New
-
-- **Tournaments:** Teams can look for players, and Free Agents can ask to join a team that is looking.
-
-### Improved
-
-- **Live streams:** the match page plays the live stream from our Twitch channel.
-- **Live streams:** the broadcast keeps running after a match ends, so staff can move it to the next match.
-- **Live streams:** the match page shows the DEAFCS Twitch stream only while it is live.
-- **Utility:** Map callout names now show by default. You can still switch them off, and your choice is remembered.
-- **Teams:** The Matches tab shows the players who played each match instead of an ELO change.
-
-### Fixed
-
-- **Live streams:** staff can switch a running broadcast to another live match from the match page.
-- **Highlights:** Best Round highlights show the right number of kills.
-- **Profiles:** The Cancelled badge in Recent matches is no longer cut off.
 
 Older days are in [entries](entries).

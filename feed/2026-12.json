@@ -2,6 +2,40 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-04",
+      "revision": 1,
+      "title": "Patch Notes | December 4, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Streams",
+            "text": "Administrators can start or switch a Community stream from the match info bar."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Profiles",
+            "text": "New roster photos are checked by an administrator before they appear."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Sanctions",
+            "text": "Your own sanctions show a warning replaced by a ban as Superseded."
+          },
+          {
+            "area": "Teams",
+            "text": "The next and last match lines in Your Teams no longer overlap in long languages."
+          },
+          {
+            "area": "Navigation",
+            "text": "The Install App button no longer overlaps the icons next to it."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-03",
       "revision": 4,
       "title": "Patch Notes | December 3, 2026",
