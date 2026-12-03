@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-03",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 3, 2026",
       "summary": "",
       "sections": {
@@ -23,6 +23,10 @@
           {
             "area": "Moderation",
             "text": "A second sanction issued right after a warning now counts that warning."
+          },
+          {
+            "area": "Utility",
+            "text": "Verified players can start a Pracc server again without DEAFCS Plus."
           }
         ]
       }

@@ -3288,7 +3288,7 @@
     }
   },
   "2026-12-03": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "e05d9bd63489": {
         "type": "fixed",
@@ -3310,6 +3310,13 @@
         "text": "Administrators can set a custom ban length for critical violations.",
         "status": "published",
         "source": "release:851193ec5b769fa4"
+      },
+      "030831a0bf42": {
+        "type": "fixed",
+        "area": "Utility",
+        "text": "Verified players can start a Pracc server again without DEAFCS Plus.",
+        "status": "published",
+        "source": "release:63e3f6911701cfc5"
       }
     }
   }

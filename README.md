@@ -15,6 +15,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Moderation:** A second sanction issued right after a warning now counts that warning.
+- **Utility:** Verified players can start a Pracc server again without DEAFCS Plus.
 
 ## Patch Notes | December 2, 2026
 
