@@ -3288,7 +3288,7 @@
     }
   },
   "2026-12-03": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "e05d9bd63489": {
         "type": "fixed",
@@ -3317,6 +3317,48 @@
         "text": "Verified players can start a Pracc server again without DEAFCS Plus.",
         "status": "published",
         "source": "release:63e3f6911701cfc5"
+      },
+      "f3d70d75d869": {
+        "type": "improved",
+        "area": "Staff",
+        "text": "Player Reports, Support Requests and Verification share one consistent workspace layout.",
+        "status": "published",
+        "source": "release:ba008434ccf7bb42"
+      },
+      "f4801ad6b1d6": {
+        "type": "fixed",
+        "area": "Staff",
+        "text": "Player report notifications open the report's case.",
+        "status": "published",
+        "source": "release:ba008434ccf7bb42"
+      },
+      "7035acc56e9b": {
+        "type": "new",
+        "area": "Support",
+        "text": "Ban Appeal is now a support request category.",
+        "status": "published",
+        "source": "release:ba008434ccf7bb42"
+      },
+      "224ef150da26": {
+        "type": "improved",
+        "area": "Verification",
+        "text": "Applications waiting for a player reply close automatically after the configured number of days.",
+        "status": "published",
+        "source": "release:ba008434ccf7bb42"
+      },
+      "0d8376ab0925": {
+        "type": "fixed",
+        "area": "Moderation",
+        "text": "A warning now shows as superseded once a later ban for the same kind of behaviour starts.",
+        "status": "published",
+        "source": "release:ba008434ccf7bb42"
+      },
+      "c6652f3f4f7f": {
+        "type": "fixed",
+        "area": "Staff",
+        "text": "Notifications for resolved reports, support requests and verification applications disappear automatically.",
+        "status": "published",
+        "source": "release:ba008434ccf7bb42"
       }
     }
   }

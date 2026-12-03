@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-03",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 3, 2026",
       "summary": "",
       "sections": {
@@ -11,12 +11,24 @@
           {
             "area": "Moderation",
             "text": "Administrators can set a custom ban length for critical violations."
+          },
+          {
+            "area": "Support",
+            "text": "Ban Appeal is now a support request category."
           }
         ],
         "improved": [
           {
             "area": "Moderation",
             "text": "Escalation stages now go down one at a time after clean periods instead of resetting all at once."
+          },
+          {
+            "area": "Staff",
+            "text": "Player Reports, Support Requests and Verification share one consistent workspace layout."
+          },
+          {
+            "area": "Verification",
+            "text": "Applications waiting for a player reply close automatically after the configured number of days."
           }
         ],
         "fixed": [
@@ -27,6 +39,18 @@
           {
             "area": "Utility",
             "text": "Verified players can start a Pracc server again without DEAFCS Plus."
+          },
+          {
+            "area": "Staff",
+            "text": "Player report notifications open the report's case."
+          },
+          {
+            "area": "Moderation",
+            "text": "A warning now shows as superseded once a later ban for the same kind of behaviour starts."
+          },
+          {
+            "area": "Staff",
+            "text": "Notifications for resolved reports, support requests and verification applications disappear automatically."
           }
         ]
       }

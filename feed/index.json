@@ -3,7 +3,7 @@
     {
       "month": "2026-12",
       "days": 2,
-      "hash": "d99534bf262f3d57"
+      "hash": "7d926fb052299eee"
     },
     {
       "month": "2026-11",
@@ -49,6 +49,7 @@
     "Servers",
     "Settings",
     "Site",
+    "Staff",
     "Steam",
     "Streams",
     "Support",
@@ -63,7 +64,7 @@
   ],
   "latest": {
     "date": "2026-12-03",
-    "revision": 2
+    "revision": 3
   },
   "monitoredOn": "2026-12-03"
 }

@@ -7,15 +7,21 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### New
 
 - **Moderation:** Administrators can set a custom ban length for critical violations.
+- **Support:** Ban Appeal is now a support request category.
 
 ### Improved
 
 - **Moderation:** Escalation stages now go down one at a time after clean periods instead of resetting all at once.
+- **Staff:** Player Reports, Support Requests and Verification share one consistent workspace layout.
+- **Verification:** Applications waiting for a player reply close automatically after the configured number of days.
 
 ### Fixed
 
 - **Moderation:** A second sanction issued right after a warning now counts that warning.
 - **Utility:** Verified players can start a Pracc server again without DEAFCS Plus.
+- **Staff:** Player report notifications open the report's case.
+- **Moderation:** A warning now shows as superseded once a later ban for the same kind of behaviour starts.
+- **Staff:** Notifications for resolved reports, support requests and verification applications disappear automatically.
 
 ## Patch Notes | December 2, 2026
 
