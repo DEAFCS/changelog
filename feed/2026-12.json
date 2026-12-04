@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -11,6 +11,10 @@
           {
             "area": "Streams",
             "text": "Administrators can start or switch a Community stream from the match info bar."
+          },
+          {
+            "area": "Chat",
+            "text": "A down-arrow button jumps back to the latest messages."
           }
         ],
         "improved": [
@@ -31,6 +35,14 @@
           {
             "area": "Navigation",
             "text": "The Install App button no longer overlaps the icons next to it."
+          },
+          {
+            "area": "Bans",
+            "text": "The last match date and time in the Bans list are no longer cut off."
+          },
+          {
+            "area": "Chat",
+            "text": "Global Chat opens at the latest messages after a refresh."
           }
         ]
       }

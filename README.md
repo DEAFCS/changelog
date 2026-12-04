@@ -7,6 +7,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### New
 
 - **Streams:** Administrators can start or switch a Community stream from the match info bar.
+- **Chat:** A down-arrow button jumps back to the latest messages.
 
 ### Improved
 
@@ -17,6 +18,8 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Sanctions:** Your own sanctions show a warning replaced by a ban as Superseded.
 - **Teams:** The next and last match lines in Your Teams no longer overlap in long languages.
 - **Navigation:** The Install App button no longer overlaps the icons next to it.
+- **Bans:** The last match date and time in the Bans list are no longer cut off.
+- **Chat:** Global Chat opens at the latest messages after a refresh.
 
 ## Patch Notes | December 3, 2026
 

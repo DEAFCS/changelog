@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3420,6 +3420,27 @@
         "text": "New roster photos are checked by an administrator before they appear.",
         "status": "published",
         "source": "release:15774303e0c1e408"
+      },
+      "c2484643ca98": {
+        "type": "fixed",
+        "area": "Bans",
+        "text": "The last match date and time in the Bans list are no longer cut off.",
+        "status": "published",
+        "source": "release:23cb5881101eab9c"
+      },
+      "7730569b1b08": {
+        "type": "fixed",
+        "area": "Chat",
+        "text": "Global Chat opens at the latest messages after a refresh.",
+        "status": "published",
+        "source": "release:23cb5881101eab9c"
+      },
+      "a43140b0848c": {
+        "type": "new",
+        "area": "Chat",
+        "text": "A down-arrow button jumps back to the latest messages.",
+        "status": "published",
+        "source": "release:23cb5881101eab9c"
       }
     }
   }

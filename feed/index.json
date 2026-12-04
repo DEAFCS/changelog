@@ -3,7 +3,7 @@
     {
       "month": "2026-12",
       "days": 3,
-      "hash": "a38a1681bc267334"
+      "hash": "b6787996abd13c95"
     },
     {
       "month": "2026-11",
@@ -16,6 +16,7 @@
     "Alerts",
     "Awards",
     "Badges",
+    "Bans",
     "Branding",
     "Career",
     "Changelog",
@@ -65,7 +66,7 @@
   ],
   "latest": {
     "date": "2026-12-04",
-    "revision": 1
+    "revision": 2
   },
-  "monitoredOn": "2026-12-03"
+  "monitoredOn": "2026-12-04"
 }
