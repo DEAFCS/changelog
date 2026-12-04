@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 4,
+      "revision": 5,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -27,6 +27,10 @@
           {
             "area": "Matchmaking",
             "text": "A one-time reminder to download the DEAFCS workshop maps before your first search."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "The Play page now says when matchmaking is closed in your region."
           }
         ],
         "improved": [

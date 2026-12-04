@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 4,
+    "revision": 5,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3469,6 +3469,13 @@
         "text": "A one-time reminder to download the DEAFCS workshop maps before your first search.",
         "status": "published",
         "source": "release:bc300044bfc1f4ee"
+      },
+      "9a94adde077e": {
+        "type": "new",
+        "area": "Matchmaking",
+        "text": "The Play page now says when matchmaking is closed in your region.",
+        "status": "published",
+        "source": "release:f21c907786263336"
       }
     }
   }
