@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 3,
+      "revision": 4,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -23,6 +23,10 @@
           {
             "area": "Moderation",
             "text": "Player report cases have a Watch Demo button next to Chat log."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "A one-time reminder to download the DEAFCS workshop maps before your first search."
           }
         ],
         "improved": [

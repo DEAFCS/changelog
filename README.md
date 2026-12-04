@@ -10,6 +10,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Chat:** A down-arrow button jumps back to the latest messages.
 - **Moderation:** Player report cases show the reporter's and the reported player's chat messages in blue and orange, with a Focused chat column for the two of them.
 - **Moderation:** Player report cases have a Watch Demo button next to Chat log.
+- **Matchmaking:** A one-time reminder to download the DEAFCS workshop maps before your first search.
 
 ### Improved
 

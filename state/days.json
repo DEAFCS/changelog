@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 3,
+    "revision": 4,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3462,6 +3462,13 @@
         "text": "Player report cases have a Watch Demo button next to Chat log.",
         "status": "published",
         "source": "release:6ec3aa254beadd72"
+      },
+      "4c4a6eb769c3": {
+        "type": "new",
+        "area": "Matchmaking",
+        "text": "A one-time reminder to download the DEAFCS workshop maps before your first search.",
+        "status": "published",
+        "source": "release:bc300044bfc1f4ee"
       }
     }
   }
