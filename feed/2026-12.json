@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 5,
+      "revision": 6,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -41,6 +41,14 @@
           {
             "area": "General",
             "text": "The Changelog has fewer, broader sections that match 5Stack, so related changes are easier to find."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Players whose ban ends before a tournament starts can now register and check in."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Players banned past a tournament's start are removed automatically, and their team keeps its place with a new captain if needed."
           }
         ],
         "fixed": [

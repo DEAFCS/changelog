@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 5,
+    "revision": 6,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3476,6 +3476,20 @@
         "text": "The Play page now says when matchmaking is closed in your region.",
         "status": "published",
         "source": "release:f21c907786263336"
+      },
+      "91ddbad74a5d": {
+        "type": "improved",
+        "area": "Tournaments",
+        "text": "Players whose ban ends before a tournament starts can now register and check in.",
+        "status": "published",
+        "source": "release:2a48e1eabbb8b0a1"
+      },
+      "8f60ae773fa6": {
+        "type": "improved",
+        "area": "Tournaments",
+        "text": "Players banned past a tournament's start are removed automatically, and their team keeps its place with a new captain if needed.",
+        "status": "published",
+        "source": "release:2a48e1eabbb8b0a1"
       }
     }
   }
