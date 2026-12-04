@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3441,6 +3441,27 @@
         "text": "A down-arrow button jumps back to the latest messages.",
         "status": "published",
         "source": "release:23cb5881101eab9c"
+      },
+      "649098239299": {
+        "type": "improved",
+        "area": "General",
+        "text": "The Changelog has fewer, broader sections that match 5Stack, so related changes are easier to find.",
+        "status": "published",
+        "source": "release:6ec3aa254beadd72"
+      },
+      "fd327210dcf8": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Player report cases show the reporter's and the reported player's chat messages in blue and orange, with a Focused chat column for the two of them.",
+        "status": "published",
+        "source": "release:6ec3aa254beadd72"
+      },
+      "391ef37a9602": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Player report cases have a Watch Demo button next to Chat log.",
+        "status": "published",
+        "source": "release:6ec3aa254beadd72"
       }
     }
   }

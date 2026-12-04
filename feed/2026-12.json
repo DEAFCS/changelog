@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -15,12 +15,24 @@
           {
             "area": "Chat",
             "text": "A down-arrow button jumps back to the latest messages."
+          },
+          {
+            "area": "Moderation",
+            "text": "Player report cases show the reporter's and the reported player's chat messages in blue and orange, with a Focused chat column for the two of them."
+          },
+          {
+            "area": "Moderation",
+            "text": "Player report cases have a Watch Demo button next to Chat log."
           }
         ],
         "improved": [
           {
             "area": "Profiles",
             "text": "New roster photos are checked by an administrator before they appear."
+          },
+          {
+            "area": "General",
+            "text": "The Changelog has fewer, broader sections that match 5Stack, so related changes are easier to find."
           }
         ],
         "fixed": [
