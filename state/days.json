@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 7,
+    "revision": 8,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3511,6 +3511,27 @@
         "text": "Every new article now appears in your notifications.",
         "status": "published",
         "source": "release:abf4221b547b06ac"
+      },
+      "6da6a2746a12": {
+        "type": "fixed",
+        "area": "Notifications",
+        "text": "A notification you mark as read now stays in place and turns grey.",
+        "status": "published",
+        "source": "release:d99a2e3a4b617128"
+      },
+      "89f84225afff": {
+        "type": "fixed",
+        "area": "Tournaments",
+        "text": "Tournament notifications show the start time in your own time zone.",
+        "status": "published",
+        "source": "release:d99a2e3a4b617128"
+      },
+      "4115e23cbb07": {
+        "type": "fixed",
+        "area": "Notifications",
+        "text": "The notification bell no longer looks empty after Mark all read.",
+        "status": "published",
+        "source": "release:d99a2e3a4b617128"
       }
     }
   }

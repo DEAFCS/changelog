@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 7,
+      "revision": 8,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -83,6 +83,18 @@
           {
             "area": "News",
             "text": "Every new article now appears in your notifications."
+          },
+          {
+            "area": "Notifications",
+            "text": "A notification you mark as read now stays in place and turns grey."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Tournament notifications show the start time in your own time zone."
+          },
+          {
+            "area": "Notifications",
+            "text": "The notification bell no longer looks empty after Mark all read."
           }
         ]
       }
