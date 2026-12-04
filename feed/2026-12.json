@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-04",
-      "revision": 6,
+      "revision": 7,
       "title": "Patch Notes | December 4, 2026",
       "summary": "",
       "sections": {
@@ -49,6 +49,10 @@
           {
             "area": "Tournaments",
             "text": "Players banned past a tournament's start are removed automatically, and their team keeps its place with a new captain if needed."
+          },
+          {
+            "area": "Notifications",
+            "text": "A cleaner, more compact notification bell with sections, grouped notices and a full Notifications page."
           }
         ],
         "fixed": [
@@ -71,6 +75,14 @@
           {
             "area": "Chat",
             "text": "Global Chat opens at the latest messages after a refresh."
+          },
+          {
+            "area": "News",
+            "text": "New articles no longer get lost in the notification bell."
+          },
+          {
+            "area": "News",
+            "text": "Every new article now appears in your notifications."
           }
         ]
       }

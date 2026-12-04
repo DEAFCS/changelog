@@ -3384,7 +3384,7 @@
     }
   },
   "2026-12-04": {
-    "revision": 6,
+    "revision": 7,
     "items": {
       "eedbd3337bda": {
         "type": "fixed",
@@ -3490,6 +3490,27 @@
         "text": "Players banned past a tournament's start are removed automatically, and their team keeps its place with a new captain if needed.",
         "status": "published",
         "source": "release:2a48e1eabbb8b0a1"
+      },
+      "7217d1191b4d": {
+        "type": "improved",
+        "area": "Notifications",
+        "text": "A cleaner, more compact notification bell with sections, grouped notices and a full Notifications page.",
+        "status": "published",
+        "source": "release:abf4221b547b06ac"
+      },
+      "234b6806b1f2": {
+        "type": "fixed",
+        "area": "News",
+        "text": "New articles no longer get lost in the notification bell.",
+        "status": "published",
+        "source": "release:abf4221b547b06ac"
+      },
+      "f90077d34253": {
+        "type": "fixed",
+        "area": "News",
+        "text": "Every new article now appears in your notifications.",
+        "status": "published",
+        "source": "release:abf4221b547b06ac"
       }
     }
   }

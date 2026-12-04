@@ -19,6 +19,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **General:** The Changelog has fewer, broader sections that match 5Stack, so related changes are easier to find.
 - **Tournaments:** Players whose ban ends before a tournament starts can now register and check in.
 - **Tournaments:** Players banned past a tournament's start are removed automatically, and their team keeps its place with a new captain if needed.
+- **Notifications:** A cleaner, more compact notification bell with sections, grouped notices and a full Notifications page.
 
 ### Fixed
 
@@ -27,6 +28,8 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Navigation:** The Install App button no longer overlaps the icons next to it.
 - **Bans:** The last match date and time in the Bans list are no longer cut off.
 - **Chat:** Global Chat opens at the latest messages after a refresh.
+- **News:** New articles no longer get lost in the notification bell.
+- **News:** Every new article now appears in your notifications.
 
 ## Patch Notes | December 3, 2026
 
