@@ -2,6 +2,25 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 7, 2026
+
+### New
+
+- **Verification:** Players can see the date their application closes if they don't reply.
+- **Tournaments:** A check-in popup with a countdown and a Check In button when your tournament check-in opens.
+- **Verification:** Automatic reminders 7 days and 24 hours before an unanswered application closes.
+
+### Improved
+
+- **Verification:** Staff see applications in order of the latest reply.
+- **Career:** Bigger category icons and a simpler filter bar with All, Owned, Unlocked and Locked.
+- **Verification:** Clearer reply deadline text for players.
+
+### Fixed
+
+- **Tournaments:** Check-in notifications stop asking once you have checked in.
+- **Tournaments:** Only players who can check their team in get the team check-in notification.
+
 ## Patch Notes | December 4, 2026
 
 ### New
@@ -337,25 +356,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Profiles:** Your website language is saved to your account and comes back when you sign in on another device.
 - **Matchmaking:** Play loads your regions again, so you can join the queue.
 - **Matches:** When staff remove a mistaken abandon, that match's Career XP comes back.
-
-## Patch Notes | November 18, 2026
-
-### New
-
-- **Career:** The Leveling System is now available! Play matches, earn XP and level up.
-- **Career:** Earn Stacks and unlock free level rewards.
-- **Locker:** Customize your profile with the Locker.
-- **Badges:** Collect Badges and unlock special Titles by completing challenges.
-
-### Improved
-
-- **Profiles:** Award trophies on player profiles are bigger and easier to see.
-- **Matches:** Report This Player now opens 30 minutes after a match ends and stays open for 24 hours.
-- **Career:** Improved Career XP tracking and protection against duplicate rewards.
-- **Maps:** Cobblestone shows its new CS2 picture and patch.
-
-### Fixed
-
-- **Profiles:** The Badges section no longer shows an extra arrow, and is hidden until a player earns a badge.
 
 Older days are in [entries](entries).

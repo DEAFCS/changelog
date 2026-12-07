@@ -3534,5 +3534,66 @@
         "source": "release:d99a2e3a4b617128"
       }
     }
+  },
+  "2026-12-07": {
+    "revision": 1,
+    "items": {
+      "31c8a0219968": {
+        "type": "improved",
+        "area": "Verification",
+        "text": "Staff see applications in order of the latest reply.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "b7c618c265ec": {
+        "type": "new",
+        "area": "Verification",
+        "text": "Players can see the date their application closes if they don't reply.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "8e068767a199": {
+        "type": "improved",
+        "area": "Career",
+        "text": "Bigger category icons and a simpler filter bar with All, Owned, Unlocked and Locked.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "44c796bcfd39": {
+        "type": "new",
+        "area": "Tournaments",
+        "text": "A check-in popup with a countdown and a Check In button when your tournament check-in opens.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "2eb2e8f96aca": {
+        "type": "improved",
+        "area": "Verification",
+        "text": "Clearer reply deadline text for players.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "43028d99be38": {
+        "type": "fixed",
+        "area": "Tournaments",
+        "text": "Check-in notifications stop asking once you have checked in.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "86c9d51c513e": {
+        "type": "fixed",
+        "area": "Tournaments",
+        "text": "Only players who can check their team in get the team check-in notification.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      },
+      "b8e736b5ad5f": {
+        "type": "new",
+        "area": "Verification",
+        "text": "Automatic reminders 7 days and 24 hours before an unanswered application closes.",
+        "status": "published",
+        "source": "release:425fc6bd5dabf47f"
+      }
+    }
   }
 }

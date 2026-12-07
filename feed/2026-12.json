@@ -2,6 +2,52 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-07",
+      "revision": 1,
+      "title": "Patch Notes | December 7, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Verification",
+            "text": "Players can see the date their application closes if they don't reply."
+          },
+          {
+            "area": "Tournaments",
+            "text": "A check-in popup with a countdown and a Check In button when your tournament check-in opens."
+          },
+          {
+            "area": "Verification",
+            "text": "Automatic reminders 7 days and 24 hours before an unanswered application closes."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Verification",
+            "text": "Staff see applications in order of the latest reply."
+          },
+          {
+            "area": "Career",
+            "text": "Bigger category icons and a simpler filter bar with All, Owned, Unlocked and Locked."
+          },
+          {
+            "area": "Verification",
+            "text": "Clearer reply deadline text for players."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Tournaments",
+            "text": "Check-in notifications stop asking once you have checked in."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Only players who can check their team in get the team check-in notification."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-04",
       "revision": 8,
       "title": "Patch Notes | December 4, 2026",
