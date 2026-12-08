@@ -2,6 +2,13 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 8, 2026
+
+### Improved
+
+- **Matches:** The matches list loads its total without recounting every second.
+- **Matches:** Finished match pages load lighter when many people watch them.
+
 ## Patch Notes | December 7, 2026
 
 ### New
@@ -317,44 +324,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Matches:** Unused utility on death now shows a dash instead of a misleading $0 when there is no data.
 - **Matches:** Map Analysis now uses the new map radars, so kill and death markers line up with the 2D replay (Ancient fixed).
 - **Teams:** The roster photo viewer stays on the same player when the roster changes.
-
-## Patch Notes | November 19, 2026
-
-### New
-
-- **Watch:** the official DEAFCS Twitch channel shows on the Watch page whenever it is live.
-- **Matches:** Organizers can change a map that has not started yet, from the map card or Fix a Problem.
-- **Profiles:** Administrators can remove an uploaded avatar that breaks the rules.
-- **Profiles:** Kingmaker, Major Ready and Grand Marshal can now be earned.
-
-### Improved
-
-- **Matches:** the broadcast now plays on its own Watch page, opened with the orange Watch Broadcast button in the match bar.
-- **Matches:** the orange Watch Broadcast button opens the match broadcast on Twitch in a new tab.
-- **Matches:** Watch on match lists opens the stream on Twitch, YouTube or Kick in a new tab.
-- **Profiles:** Uploading a custom avatar now needs a verified account, and photo location data is removed from uploads.
-- **Matches:** The 3D replay loads faster and shows props, cars and shadows more accurately.
-- **Matches:** The replay clock turns red with a bomb icon after the plant.
-- **Matches:** A demo replay in a tab left in the background for 5 minutes stops and offers Watch again, and a replay opened in a background tab starts when you look at it.
-- **General:** Russian and Ukrainian now cover matchmaking, matches, tournaments, verification, Career, rules and settings, with fewer English words left.
-- **General:** Spanish and Brazilian Portuguese now cover matchmaking, matches, tournaments, verification, Career, rules and settings, with fewer English words left.
-- **Matches:** The Switch Stream option now simply shows GOTV or LIVE.
-- **Matches:** The match rewards card shows your rating change, XP breakdown and Stacks.
-
-### Fixed
-
-- **Watch:** a DEAFCS broadcast on Twitch shows its real Twitch viewer count instead of 0.
-- **Matches:** Schedule Match is only shown to people who can schedule matches.
-- **Matchmaking:** The queue skips regions whose servers are offline and tells you when all of them are.
-- **Matchmaking:** A match still waiting for a server after 30 minutes is canceled, with no penalty for anyone.
-- **Highlights:** Clips show your uploaded avatar instead of a broken image.
-- **Matches:** The 2D/3D replay no longer flickers when a panel opens above it.
-- **Settings:** The Reparse All Demos warning describes how reparsing runs correctly.
-- **Matches:** A match that ends early by forfeit or surrender keeps its demo.
-- **Matches:** Closing the demo viewer while a clip is rendering no longer stops you from making new clips.
-- **Matches:** A demo replay no longer stops when your connection drops or reconnects.
-- **Profiles:** Your website language is saved to your account and comes back when you sign in on another device.
-- **Matchmaking:** Play loads your regions again, so you can join the queue.
-- **Matches:** When staff remove a mistaken abandon, that match's Career XP comes back.
 
 Older days are in [entries](entries).

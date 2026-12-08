@@ -3595,5 +3595,24 @@
         "source": "release:425fc6bd5dabf47f"
       }
     }
+  },
+  "2026-12-08": {
+    "revision": 1,
+    "items": {
+      "762c4d20dd0c": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "The matches list loads its total without recounting every second.",
+        "status": "published",
+        "source": "release:6e44f6c0bd65d8da"
+      },
+      "0796ca176e39": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Finished match pages load lighter when many people watch them.",
+        "status": "published",
+        "source": "release:6e44f6c0bd65d8da"
+      }
+    }
   }
 }

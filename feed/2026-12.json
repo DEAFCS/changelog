@@ -2,6 +2,26 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-08",
+      "revision": 1,
+      "title": "Patch Notes | December 8, 2026",
+      "summary": "",
+      "sections": {
+        "new": [],
+        "improved": [
+          {
+            "area": "Matches",
+            "text": "The matches list loads its total without recounting every second."
+          },
+          {
+            "area": "Matches",
+            "text": "Finished match pages load lighter when many people watch them."
+          }
+        ],
+        "fixed": []
+      }
+    },
+    {
       "date": "2026-12-07",
       "revision": 1,
       "title": "Patch Notes | December 7, 2026",
