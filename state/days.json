@@ -3597,7 +3597,7 @@
     }
   },
   "2026-12-08": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "762c4d20dd0c": {
         "type": "improved",
@@ -3612,6 +3612,34 @@
         "text": "Finished match pages load lighter when many people watch them.",
         "status": "published",
         "source": "release:6e44f6c0bd65d8da"
+      },
+      "5ab8acef9dab": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Streamers and Moderators can now start and switch match streams from the match info banner.",
+        "status": "published",
+        "source": "release:f8c7a23d6283dcab"
+      },
+      "a76c82060a6c": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Each team now shows its average ELO on the right of the team name, before, during and after rated matches.",
+        "status": "published",
+        "source": "release:f8c7a23d6283dcab"
+      },
+      "b5314c5ea69a": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "A ban notice now opens the banned player's profile.",
+        "status": "published",
+        "source": "release:f8c7a23d6283dcab"
+      },
+      "02421a5cf9ff": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "Ban notices no longer show private moderation reasons to other players.",
+        "status": "published",
+        "source": "release:f8c7a23d6283dcab"
       }
     }
   }

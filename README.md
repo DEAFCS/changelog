@@ -8,6 +8,10 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 - **Matches:** The matches list loads its total without recounting every second.
 - **Matches:** Finished match pages load lighter when many people watch them.
+- **Matches:** Streamers and Moderators can now start and switch match streams from the match info banner.
+- **Matches:** Each team now shows its average ELO on the right of the team name, before, during and after rated matches.
+- **Profiles:** A ban notice now opens the banned player's profile.
+- **Profiles:** Ban notices no longer show private moderation reasons to other players.
 
 ## Patch Notes | December 7, 2026
 

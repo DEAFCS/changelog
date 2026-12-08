@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-08",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 8, 2026",
       "summary": "",
       "sections": {
@@ -16,6 +16,22 @@
           {
             "area": "Matches",
             "text": "Finished match pages load lighter when many people watch them."
+          },
+          {
+            "area": "Matches",
+            "text": "Streamers and Moderators can now start and switch match streams from the match info banner."
+          },
+          {
+            "area": "Matches",
+            "text": "Each team now shows its average ELO on the right of the team name, before, during and after rated matches."
+          },
+          {
+            "area": "Profiles",
+            "text": "A ban notice now opens the banned player's profile."
+          },
+          {
+            "area": "Profiles",
+            "text": "Ban notices no longer show private moderation reasons to other players."
           }
         ],
         "fixed": []
