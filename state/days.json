@@ -3644,7 +3644,7 @@
     }
   },
   "2026-12-09": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "8c2eda70aec4": {
         "type": "new",
@@ -3673,6 +3673,27 @@
         "text": "Redline gives armor every round and AWP India and Redline skip the knife round again.",
         "status": "published",
         "source": "release:a4c3bfce64a69b11"
+      },
+      "b1bfcd46a5c3": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "A match whose ELO was voided now shows Voided with the removed ELO change crossed out.",
+        "status": "published",
+        "source": "release:09626a3eaddab41b"
+      },
+      "10055707d9ce": {
+        "type": "fixed",
+        "area": "Notifications",
+        "text": "The banned player's name in a Player Banned notification is a link again.",
+        "status": "published",
+        "source": "release:09626a3eaddab41b"
+      },
+      "e84ebefbacd2": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Voiding a match's ELO now only removes that match's ELO change and no longer slows the site down.",
+        "status": "published",
+        "source": "release:09626a3eaddab41b"
       }
     }
   }

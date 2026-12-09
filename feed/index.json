@@ -3,7 +3,7 @@
     {
       "month": "2026-12",
       "days": 6,
-      "hash": "079a2fd44db7db37"
+      "hash": "5fe0eb68dad05222"
     },
     {
       "month": "2026-11",
@@ -66,7 +66,7 @@
   ],
   "latest": {
     "date": "2026-12-09",
-    "revision": 1
+    "revision": 2
   },
   "monitoredOn": "2026-12-09"
 }

@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-09",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 9, 2026",
       "summary": "",
       "sections": {
@@ -21,12 +21,24 @@
           {
             "area": "Matches",
             "text": "The players in the top bar's current match show cleaner avatars."
+          },
+          {
+            "area": "Matches",
+            "text": "A match whose ELO was voided now shows Voided with the removed ELO change crossed out."
+          },
+          {
+            "area": "Matches",
+            "text": "Voiding a match's ELO now only removes that match's ELO change and no longer slows the site down."
           }
         ],
         "fixed": [
           {
             "area": "Matches",
             "text": "Redline gives armor every round and AWP India and Redline skip the knife round again."
+          },
+          {
+            "area": "Notifications",
+            "text": "The banned player's name in a Player Banned notification is a link again."
           }
         ]
       }
