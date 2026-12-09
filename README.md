@@ -14,11 +14,14 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Matches:** The players in the top bar's current match show cleaner avatars.
 - **Matches:** A match whose ELO was voided now shows Voided with the removed ELO change crossed out.
 - **Matches:** Voiding a match's ELO now only removes that match's ELO change and no longer slows the site down.
+- **Matches:** The ELO popup now explains in simple steps why ELO went up or down.
+- **Rules:** The FAQ, Matchmaking Rules and Stats Guide explain the current ELO system and voided matches.
 
 ### Fixed
 
 - **Matches:** Redline gives armor every round and AWP India and Redline skip the knife round again.
 - **Notifications:** The banned player's name in a Player Banned notification is a link again.
+- **Chat:** Searching for a friend in New message shows a clear text when nobody matches.
 
 ## Patch Notes | December 8, 2026
 

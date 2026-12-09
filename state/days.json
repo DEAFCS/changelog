@@ -3644,7 +3644,7 @@
     }
   },
   "2026-12-09": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "8c2eda70aec4": {
         "type": "new",
@@ -3694,6 +3694,27 @@
         "text": "Voiding a match's ELO now only removes that match's ELO change and no longer slows the site down.",
         "status": "published",
         "source": "release:09626a3eaddab41b"
+      },
+      "5ca6b6251e9e": {
+        "type": "fixed",
+        "area": "Chat",
+        "text": "Searching for a friend in New message shows a clear text when nobody matches.",
+        "status": "published",
+        "source": "release:8d5d4ca5b1d52f4e"
+      },
+      "d2a088bb8dc8": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "The ELO popup now explains in simple steps why ELO went up or down.",
+        "status": "published",
+        "source": "release:8d5d4ca5b1d52f4e"
+      },
+      "de84061cedad": {
+        "type": "improved",
+        "area": "Rules",
+        "text": "The FAQ, Matchmaking Rules and Stats Guide explain the current ELO system and voided matches.",
+        "status": "published",
+        "source": "release:8d5d4ca5b1d52f4e"
       }
     }
   }

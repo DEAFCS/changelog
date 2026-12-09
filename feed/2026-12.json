@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-09",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 9, 2026",
       "summary": "",
       "sections": {
@@ -29,6 +29,14 @@
           {
             "area": "Matches",
             "text": "Voiding a match's ELO now only removes that match's ELO change and no longer slows the site down."
+          },
+          {
+            "area": "Matches",
+            "text": "The ELO popup now explains in simple steps why ELO went up or down."
+          },
+          {
+            "area": "Rules",
+            "text": "The FAQ, Matchmaking Rules and Stats Guide explain the current ELO system and voided matches."
           }
         ],
         "fixed": [
@@ -39,6 +47,10 @@
           {
             "area": "Notifications",
             "text": "The banned player's name in a Player Banned notification is a link again."
+          },
+          {
+            "area": "Chat",
+            "text": "Searching for a friend in New message shows a clear text when nobody matches."
           }
         ]
       }
