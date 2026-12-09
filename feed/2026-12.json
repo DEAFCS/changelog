@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-09",
-      "revision": 3,
+      "revision": 4,
       "title": "Patch Notes | December 9, 2026",
       "summary": "",
       "sections": {
@@ -51,6 +51,10 @@
           {
             "area": "Chat",
             "text": "Searching for a friend in New message shows a clear text when nobody matches."
+          },
+          {
+            "area": "Matches",
+            "text": "On phones, tap an ELO change to see how it was calculated."
           }
         ]
       }

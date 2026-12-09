@@ -22,6 +22,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Matches:** Redline gives armor every round and AWP India and Redline skip the knife round again.
 - **Notifications:** The banned player's name in a Player Banned notification is a link again.
 - **Chat:** Searching for a friend in New message shows a clear text when nobody matches.
+- **Matches:** On phones, tap an ELO change to see how it was calculated.
 
 ## Patch Notes | December 8, 2026
 

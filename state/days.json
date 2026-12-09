@@ -3644,7 +3644,7 @@
     }
   },
   "2026-12-09": {
-    "revision": 3,
+    "revision": 4,
     "items": {
       "8c2eda70aec4": {
         "type": "new",
@@ -3715,6 +3715,13 @@
         "text": "The FAQ, Matchmaking Rules and Stats Guide explain the current ELO system and voided matches.",
         "status": "published",
         "source": "release:8d5d4ca5b1d52f4e"
+      },
+      "745f7e20fe0c": {
+        "type": "fixed",
+        "area": "Matches",
+        "text": "On phones, tap an ELO change to see how it was calculated.",
+        "status": "published",
+        "source": "release:a6dd520df6757564"
       }
     }
   }
