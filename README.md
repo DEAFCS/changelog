@@ -2,6 +2,21 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 9, 2026
+
+### New
+
+- **Matches:** Administrators can turn off the knife round and give armor every round per map.
+
+### Improved
+
+- **Profiles:** Administrators choose per ban whether recent teammates and opponents are told about it.
+- **Matches:** The players in the top bar's current match show cleaner avatars.
+
+### Fixed
+
+- **Matches:** Redline gives armor every round and AWP India and Redline skip the knife round again.
+
 ## Patch Notes | December 8, 2026
 
 ### Improved
@@ -306,27 +321,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 - **Profiles:** Clutch win rates count eliminated-opponent clutch wins; saved clutches remain attempts.
 - **Profiles:** The empty 1v1 clutch row is gone from Performance.
-
-## Patch Notes | November 20, 2026
-
-### New
-
-- **Matches:** Verified Users can start a delayed GOTV broadcast from the match menu and follow its progress next to the Spectate and GOTV buttons.
-- **Matches:** When a match levels you up, the rewards card shows your new level, the Stacks earned and the new Locker items, with Equip.
-
-### Improved
-
-- **Matches:** a Community GOTV broadcast now ends by itself 5 minutes after its match's stats are ready, unless it is moved to another match.
-- **Chat:** Photos and videos you send no longer carry your location or camera details.
-- **Matches:** Replay and utility radars use Valve's own map calibration, so positions line up more precisely.
-
-### Fixed
-
-- **Matches:** Verified Users now see Start Stream and the stream's loading and ready status beside Spectate and GOTV.
-- **Matches:** A map whose server restarted mid-game keeps the stats of its most complete demo.
-- **Matches:** A map whose server restarted mid-game keeps the aim, utility and accuracy stats of all its demo recordings, on the right rounds.
-- **Matches:** Unused utility on death now shows a dash instead of a misleading $0 when there is no data.
-- **Matches:** Map Analysis now uses the new map radars, so kill and death markers line up with the 2D replay (Ancient fixed).
-- **Teams:** The roster photo viewer stays on the same player when the roster changes.
 
 Older days are in [entries](entries).

@@ -2,6 +2,36 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-09",
+      "revision": 1,
+      "title": "Patch Notes | December 9, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Matches",
+            "text": "Administrators can turn off the knife round and give armor every round per map."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Profiles",
+            "text": "Administrators choose per ban whether recent teammates and opponents are told about it."
+          },
+          {
+            "area": "Matches",
+            "text": "The players in the top bar's current match show cleaner avatars."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "Redline gives armor every round and AWP India and Redline skip the knife round again."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-08",
       "revision": 2,
       "title": "Patch Notes | December 8, 2026",

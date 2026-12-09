@@ -3642,5 +3642,38 @@
         "source": "release:f8c7a23d6283dcab"
       }
     }
+  },
+  "2026-12-09": {
+    "revision": 1,
+    "items": {
+      "8c2eda70aec4": {
+        "type": "new",
+        "area": "Matches",
+        "text": "Administrators can turn off the knife round and give armor every round per map.",
+        "status": "published",
+        "source": "release:a4c3bfce64a69b11"
+      },
+      "c4b70538420a": {
+        "type": "improved",
+        "area": "Profiles",
+        "text": "Administrators choose per ban whether recent teammates and opponents are told about it.",
+        "status": "published",
+        "source": "release:a4c3bfce64a69b11"
+      },
+      "39543c0beef5": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "The players in the top bar's current match show cleaner avatars.",
+        "status": "published",
+        "source": "release:a4c3bfce64a69b11"
+      },
+      "41c77d61b659": {
+        "type": "fixed",
+        "area": "Matches",
+        "text": "Redline gives armor every round and AWP India and Redline skip the knife round again.",
+        "status": "published",
+        "source": "release:a4c3bfce64a69b11"
+      }
+    }
   }
 }
