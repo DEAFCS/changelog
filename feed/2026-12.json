@@ -2,6 +2,27 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-11",
+      "revision": 1,
+      "title": "Patch Notes | December 11, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Moderation",
+            "text": "Administrators can set when match reports open and close in App Settings."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matches",
+            "text": "Reports from the match page open 15 minutes after the match ends, and the messages show the current times."
+          }
+        ],
+        "fixed": []
+      }
+    },
+    {
       "date": "2026-12-09",
       "revision": 4,
       "title": "Patch Notes | December 9, 2026",

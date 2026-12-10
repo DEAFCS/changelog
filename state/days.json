@@ -3724,5 +3724,24 @@
         "source": "release:a6dd520df6757564"
       }
     }
+  },
+  "2026-12-11": {
+    "revision": 1,
+    "items": {
+      "e083e626457c": {
+        "type": "new",
+        "area": "Moderation",
+        "text": "Administrators can set when match reports open and close in App Settings.",
+        "status": "published",
+        "source": "release:b3e0ad920bd1eee0"
+      },
+      "3410ab5f1253": {
+        "type": "improved",
+        "area": "Matches",
+        "text": "Reports from the match page open 15 minutes after the match ends, and the messages show the current times.",
+        "status": "published",
+        "source": "release:b3e0ad920bd1eee0"
+      }
+    }
   }
 }

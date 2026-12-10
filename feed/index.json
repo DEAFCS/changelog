@@ -2,8 +2,8 @@
   "months": [
     {
       "month": "2026-12",
-      "days": 6,
-      "hash": "3d644710c12970f9"
+      "days": 7,
+      "hash": "5d25793d6240a31f"
     },
     {
       "month": "2026-11",
@@ -65,8 +65,8 @@
     "Welcome"
   ],
   "latest": {
-    "date": "2026-12-09",
-    "revision": 4
+    "date": "2026-12-11",
+    "revision": 1
   },
   "monitoredOn": "2026-12-10"
 }
