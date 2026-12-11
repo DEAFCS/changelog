@@ -3726,7 +3726,7 @@
     }
   },
   "2026-12-11": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "e083e626457c": {
         "type": "new",
@@ -3741,6 +3741,13 @@
         "text": "Reports from the match page open 15 minutes after the match ends, and the messages show the current times.",
         "status": "published",
         "source": "release:b3e0ad920bd1eee0"
+      },
+      "5954842b96a1": {
+        "type": "fixed",
+        "area": "Matchmaking",
+        "text": "Joining the queue no longer fails with \"Ping too high\".",
+        "status": "published",
+        "source": "release:be7b43c72d6a2484"
       }
     }
   }

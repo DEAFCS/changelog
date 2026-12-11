@@ -12,6 +12,10 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 - **Matches:** Reports from the match page open 15 minutes after the match ends, and the messages show the current times.
 
+### Fixed
+
+- **Matchmaking:** Joining the queue no longer fails with "Ping too high".
+
 ## Patch Notes | December 9, 2026
 
 ### New

@@ -1,7 +1,7 @@
 {
   "lastDeployed": {
     "web": "a9331fa8c1f5b0162b4e1e52cb578bca9980bc63",
-    "api": "38a509408f07f1cb219eeab2a15505861945afab",
+    "api": "005c43df6b26d474e9e6feccdf44dcdc239f609e",
     "streamer": "a34f3c1727e2e3ebcba2ea1d5945c5b4f7470a72"
   },
   "processed": {
@@ -1868,6 +1868,14 @@
       "web": null,
       "api": "38a509408f07f1cb219eeab2a15505861945afab",
       "added": 0,
+      "held": 0
+    },
+    "be7b43c72d6a2484": {
+      "date": "2026-12-11",
+      "verifiedAt": "2026-12-11T15:41:11Z",
+      "web": null,
+      "api": "005c43df6b26d474e9e6feccdf44dcdc239f609e",
+      "added": 1,
       "held": 0
     }
   }
