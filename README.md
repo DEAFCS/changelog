@@ -15,6 +15,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Matchmaking:** Joining the queue no longer fails with "Ping too high".
+- **Matchmaking:** You can always queue in your region again, the faulty ping check that could block every region is gone.
 
 ## Patch Notes | December 9, 2026
 

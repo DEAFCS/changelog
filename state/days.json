@@ -3726,7 +3726,7 @@
     }
   },
   "2026-12-11": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "e083e626457c": {
         "type": "new",
@@ -3748,6 +3748,13 @@
         "text": "Joining the queue no longer fails with \"Ping too high\".",
         "status": "published",
         "source": "release:be7b43c72d6a2484"
+      },
+      "ba77b7d833ab": {
+        "type": "fixed",
+        "area": "Matchmaking",
+        "text": "You can always queue in your region again, the faulty ping check that could block every region is gone.",
+        "status": "published",
+        "source": "release:0ab21bd5b08b68ad"
       }
     }
   }

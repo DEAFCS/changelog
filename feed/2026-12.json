@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-11",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 11, 2026",
       "summary": "",
       "sections": {
@@ -23,6 +23,10 @@
           {
             "area": "Matchmaking",
             "text": "Joining the queue no longer fails with \"Ping too high\"."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "You can always queue in your region again, the faulty ping check that could block every region is gone."
           }
         ]
       }
