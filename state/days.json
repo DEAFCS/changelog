@@ -3757,5 +3757,17 @@
         "source": "release:0ab21bd5b08b68ad"
       }
     }
+  },
+  "2026-12-14": {
+    "revision": 1,
+    "items": {
+      "09da44f78262": {
+        "type": "fixed",
+        "area": "Player reports",
+        "text": "A report reopened to reply can be closed again.",
+        "status": "published",
+        "source": "release:ba187faeb0471e04"
+      }
+    }
   }
 }

@@ -2,6 +2,12 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 14, 2026
+
+### Fixed
+
+- **Player reports:** A report reopened to reply can be closed again.
+
 ## Patch Notes | December 11, 2026
 
 ### New
@@ -293,29 +299,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Matches:** A finished match shows its end time once instead of twice.
 - **Leaderboard:** A first visit opens on the current Season and Competitive 5v5, and the heading always names the Season shown.
 - **Leaderboard:** A first visit on a slow connection no longer jumps back to All Time after a reload.
-
-## Patch Notes | November 22, 2026
-
-### New
-
-- **Leaderboard:** The Season ELO Top 3 shows each place's Season reward (Coins, items and Season medal) for every mode.
-
-### Improved
-
-- **Profiles:** Account Settings now has your Roster Image, with a short description of where it shows.
-- **Languages:** about 1,000 more texts are translated in Arabic, Danish, German, French, Italian, Japanese, Korean, Polish, Swedish, Turkish and Chinese.
-- **Career:** Stacks are now called Coins everywhere on the site.
-- **Leaderboard:** Wingman and Duel Season rewards show their illustrated 2v2 and 1v1 medals.
-- **Leaderboard:** Every ranking shows the same Top 3 cards, with the player and the stat on one row.
-- **Leaderboard:** On phones the Top 3 are three full-width rows, first place on top.
-
-### Fixed
-
-- **Profiles:** Roster Image no longer shows your avatar when you have not uploaded one.
-- **Career:** Titles you own still show how you earned them in the Locker.
-- **Languages:** party size, party seats and server update times show their numbers in every language, and broken award texts are repaired.
-- **Leaderboard:** The side panel moves under the leaderboard on narrower windows or when zoomed in, and back when there is room.
-- **Leaderboard:** Top 3 player names stay readable on smaller windows and when zoomed in.
-- **Leaderboard:** Season Top 3 cards show ELO next to the player name whenever the card has room.
 
 Older days are in [entries](entries).

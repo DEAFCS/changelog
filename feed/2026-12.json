@@ -2,6 +2,22 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-14",
+      "revision": 1,
+      "title": "Patch Notes | December 14, 2026",
+      "summary": "",
+      "sections": {
+        "new": [],
+        "improved": [],
+        "fixed": [
+          {
+            "area": "Player reports",
+            "text": "A report reopened to reply can be closed again."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-11",
       "revision": 3,
       "title": "Patch Notes | December 11, 2026",
