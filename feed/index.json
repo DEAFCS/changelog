@@ -3,7 +3,7 @@
     {
       "month": "2026-12",
       "days": 8,
-      "hash": "505ca6f7b32403b2"
+      "hash": "ff54f56613e4322f"
     },
     {
       "month": "2026-11",
@@ -21,6 +21,7 @@
     "Career",
     "Changelog",
     "Chat",
+    "DEAFCS maps",
     "ELO",
     "FAQ",
     "General",
@@ -67,7 +68,7 @@
   ],
   "latest": {
     "date": "2026-12-14",
-    "revision": 1
+    "revision": 2
   },
   "monitoredOn": "2026-12-14"
 }

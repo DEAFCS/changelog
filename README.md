@@ -7,6 +7,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Fixed
 
 - **Player reports:** A report reopened to reply can be closed again.
+- **DEAFCS maps:** moving to a new game server no longer marks every official map as "New version available"
 
 ## Patch Notes | December 11, 2026
 

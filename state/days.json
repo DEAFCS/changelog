@@ -3759,7 +3759,7 @@
     }
   },
   "2026-12-14": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "09da44f78262": {
         "type": "fixed",
@@ -3767,6 +3767,13 @@
         "text": "A report reopened to reply can be closed again.",
         "status": "published",
         "source": "release:ba187faeb0471e04"
+      },
+      "e2e1dd04fbd3": {
+        "type": "fixed",
+        "area": "DEAFCS maps",
+        "text": "moving to a new game server no longer marks every official map as \"New version available\"",
+        "status": "published",
+        "source": "release:25cd0430fe27a26c"
       }
     }
   }

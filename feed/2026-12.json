@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-14",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 14, 2026",
       "summary": "",
       "sections": {
@@ -13,6 +13,10 @@
           {
             "area": "Player reports",
             "text": "A report reopened to reply can be closed again."
+          },
+          {
+            "area": "DEAFCS maps",
+            "text": "moving to a new game server no longer marks every official map as \"New version available\""
           }
         ]
       }
