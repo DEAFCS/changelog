@@ -3759,7 +3759,7 @@
     }
   },
   "2026-12-14": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "09da44f78262": {
         "type": "fixed",
@@ -3774,6 +3774,27 @@
         "text": "moving to a new game server no longer marks every official map as \"New version available\"",
         "status": "published",
         "source": "release:25cd0430fe27a26c"
+      },
+      "cad72f8a3fc6": {
+        "type": "new",
+        "area": "Notifications",
+        "text": "push notifications on PC, so match found shows as a Windows notification",
+        "status": "published",
+        "source": "release:69284c03a2a0d143"
+      },
+      "4b84c6e8e57e": {
+        "type": "fixed",
+        "area": "Notifications",
+        "text": "push no longer turns itself off on phones after a few days",
+        "status": "published",
+        "source": "release:69284c03a2a0d143"
+      },
+      "bd8e0945ea22": {
+        "type": "improved",
+        "area": "Notifications",
+        "text": "the match found push arrives faster on phones in battery saving mode",
+        "status": "published",
+        "source": "release:69284c03a2a0d143"
       }
     }
   }

@@ -3,12 +3,22 @@
   "days": [
     {
       "date": "2026-12-14",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 14, 2026",
       "summary": "",
       "sections": {
-        "new": [],
-        "improved": [],
+        "new": [
+          {
+            "area": "Notifications",
+            "text": "push notifications on PC, so match found shows as a Windows notification"
+          }
+        ],
+        "improved": [
+          {
+            "area": "Notifications",
+            "text": "the match found push arrives faster on phones in battery saving mode"
+          }
+        ],
         "fixed": [
           {
             "area": "Player reports",
@@ -17,6 +27,10 @@
           {
             "area": "DEAFCS maps",
             "text": "moving to a new game server no longer marks every official map as \"New version available\""
+          },
+          {
+            "area": "Notifications",
+            "text": "push no longer turns itself off on phones after a few days"
           }
         ]
       }
