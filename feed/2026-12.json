@@ -2,6 +2,26 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-17",
+      "revision": 1,
+      "title": "Patch Notes | December 17, 2026",
+      "summary": "",
+      "sections": {
+        "new": [],
+        "improved": [],
+        "fixed": [
+          {
+            "area": "Game server nodes",
+            "text": "the update button no longer stays on a node that already runs the newest CS2 build"
+          },
+          {
+            "area": "Game server nodes",
+            "text": "the build list marks the newest installed CS2 build as current, not an older one"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-14",
       "revision": 3,
       "title": "Patch Notes | December 14, 2026",

@@ -3797,5 +3797,24 @@
         "source": "release:69284c03a2a0d143"
       }
     }
+  },
+  "2026-12-17": {
+    "revision": 1,
+    "items": {
+      "4ade251fe637": {
+        "type": "fixed",
+        "area": "Game server nodes",
+        "text": "the update button no longer stays on a node that already runs the newest CS2 build",
+        "status": "published",
+        "source": "release:2230c702f339cdec"
+      },
+      "f66d25d84081": {
+        "type": "fixed",
+        "area": "Game server nodes",
+        "text": "the build list marks the newest installed CS2 build as current, not an older one",
+        "status": "published",
+        "source": "release:2230c702f339cdec"
+      }
+    }
   }
 }

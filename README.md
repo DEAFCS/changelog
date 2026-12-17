@@ -2,6 +2,13 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 17, 2026
+
+### Fixed
+
+- **Game server nodes:** the update button no longer stays on a node that already runs the newest CS2 build
+- **Game server nodes:** the build list marks the newest installed CS2 build as current, not an older one
+
 ## Patch Notes | December 14, 2026
 
 ### New
@@ -286,28 +293,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Matchmaking:** The Draft Room settings now open on the room's real match type (a Duel no longer shows Competitive).
 - **Matchmaking:** Changing a Draft Room's match type updates the player slots, and never removes players already in the room.
 - **Matchmaking:** Changing a Draft Room's match type now resizes the lobby, and never removes players already in it.
-
-## Patch Notes | November 23, 2026
-
-### New
-
-- **Matches:** A finished 5v5 match shows its MVP under the score.
-- **Players:** A sortable Level column shows each player's Career level.
-- **Career:** KZ Legend, KZ Master, KZ Expert and KZ Challenger now pay Career XP and Coins (100 to 400 Coins per title, 550 XP and 1,000 Coins for all four, once per player per title).
-- **Career:** Players who already held KZ titles receive the same Career XP and Coins once.
-
-### Improved
-
-- **Leaderboard:** An info icon on Player of the Month explains how the winner is chosen.
-- **Matches:** Community GOTV waits 30 seconds after the last match's stats are ready before switching to another match.
-- **Highlights:** Administrators can set a daily window for rendering highlight clips in App Settings, so live matches and streams keep the GPU. It is off by default.
-- **Matches:** Community GOTV buttons explain their status on hover, keyboard focus or tap, without a separate info icon.
-
-### Fixed
-
-- **Awards:** Automatic leaver and no-show bans no longer stop a player from becoming Player of the Month.
-- **Matches:** A finished match shows its end time once instead of twice.
-- **Leaderboard:** A first visit opens on the current Season and Competitive 5v5, and the heading always names the Season shown.
-- **Leaderboard:** A first visit on a slow connection no longer jumps back to All Time after a reload.
 
 Older days are in [entries](entries).
