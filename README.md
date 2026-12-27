@@ -2,6 +2,12 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 28, 2026
+
+### New
+
+- **Chat:** Group chats and group video calls for the phone app.
+
 ## Patch Notes | December 17, 2026
 
 ### Fixed
@@ -270,28 +276,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Utility Library:** only verified players can join a practice server
 - **Profiles:** Your pinned Career stat shows at the top right of your profile again.
 - **Chat:** Opening a conversation from the right-hand bar no longer jumps to another room with unread messages.
-
-## Patch Notes | November 25, 2026
-
-### New
-
-- **Welcome:** A new DEAFCS homepage shows live matches, highlights, game modes, tournaments, broadcasts, replays and our story.
-- **Welcome:** Contact DEAFCS directly from the Welcome page by email form or email address.
-
-### Improved
-
-- **Navigation:** The sidebar has one row for FAQ, Rules, Steam, Instagram and Install App, and About and Contact open the Welcome page.
-- **Matches:** Call for Support sits next to Join Server while the match is being played and disappears once the match has ended.
-- **Matchmaking:** Draft Rooms have a compact header with seats, status, access and Start Match in one row, and a clearer settings drawer.
-
-### Fixed
-
-- **Matches:** Call for Support can no longer be sent for a match that has already ended.
-- **Welcome:** The section links on the homepage scroll to their section instead of showing a blank page.
-- **Welcome:** The match preview no longer shows a database error.
-- **Welcome:** The latest highlight now plays automatically, muted and looping.
-- **Matchmaking:** The Draft Room settings now open on the room's real match type (a Duel no longer shows Competitive).
-- **Matchmaking:** Changing a Draft Room's match type updates the player slots, and never removes players already in the room.
-- **Matchmaking:** Changing a Draft Room's match type now resizes the lobby, and never removes players already in it.
 
 Older days are in [entries](entries).

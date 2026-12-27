@@ -3816,5 +3816,17 @@
         "source": "release:2230c702f339cdec"
       }
     }
+  },
+  "2026-12-28": {
+    "revision": 1,
+    "items": {
+      "4a290d7c6d2d": {
+        "type": "new",
+        "area": "Chat",
+        "text": "Group chats and group video calls for the phone app.",
+        "status": "published",
+        "source": "release:a1edbece009225fc"
+      }
+    }
   }
 }

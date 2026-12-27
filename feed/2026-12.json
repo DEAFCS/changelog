@@ -2,6 +2,22 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-28",
+      "revision": 1,
+      "title": "Patch Notes | December 28, 2026",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Chat",
+            "text": "Group chats and group video calls for the phone app."
+          }
+        ],
+        "improved": [],
+        "fixed": []
+      }
+    },
+    {
       "date": "2026-12-17",
       "revision": 1,
       "title": "Patch Notes | December 17, 2026",
