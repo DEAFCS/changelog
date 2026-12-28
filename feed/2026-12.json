@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-28",
-      "revision": 2,
+      "revision": 3,
       "title": "Patch Notes | December 28, 2026",
       "summary": "",
       "sections": {
@@ -15,6 +15,26 @@
           {
             "area": "Chat",
             "text": "One alert for several files sent at once."
+          },
+          {
+            "area": "Chat",
+            "text": "Select and delete several messages, workshop maps link."
+          },
+          {
+            "area": "Teams",
+            "text": "Say that an invite was sent."
+          },
+          {
+            "area": "Teams",
+            "text": "Show invited players in the open starter slots."
+          },
+          {
+            "area": "Teams",
+            "text": "Withdraw invites and always allow one more on the team page."
+          },
+          {
+            "area": "Notifications",
+            "text": "The bell shows the viewer's own read state."
           }
         ],
         "improved": [],

@@ -8,6 +8,11 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 - **Chat:** Group chats and group video calls for the phone app.
 - **Chat:** One alert for several files sent at once.
+- **Chat:** Select and delete several messages, workshop maps link.
+- **Teams:** Say that an invite was sent.
+- **Teams:** Show invited players in the open starter slots.
+- **Teams:** Withdraw invites and always allow one more on the team page.
+- **Notifications:** The bell shows the viewer's own read state.
 
 ## Patch Notes | December 17, 2026
 

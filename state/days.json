@@ -3818,7 +3818,7 @@
     }
   },
   "2026-12-28": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "4a290d7c6d2d": {
         "type": "new",
@@ -3833,6 +3833,41 @@
         "text": "One alert for several files sent at once.",
         "status": "published",
         "source": "release:ef3ed3ac0c796ad4"
+      },
+      "d3ca51a19d1c": {
+        "type": "new",
+        "area": "Chat",
+        "text": "Select and delete several messages, workshop maps link.",
+        "status": "published",
+        "source": "release:b26cfe99467cc19b"
+      },
+      "215a6bcc33ee": {
+        "type": "new",
+        "area": "Teams",
+        "text": "Say that an invite was sent.",
+        "status": "published",
+        "source": "release:b26cfe99467cc19b"
+      },
+      "8639dfce96bb": {
+        "type": "new",
+        "area": "Teams",
+        "text": "Show invited players in the open starter slots.",
+        "status": "published",
+        "source": "release:b26cfe99467cc19b"
+      },
+      "25f204a0214e": {
+        "type": "new",
+        "area": "Teams",
+        "text": "Withdraw invites and always allow one more on the team page.",
+        "status": "published",
+        "source": "release:b26cfe99467cc19b"
+      },
+      "e49ced7b3fdc": {
+        "type": "new",
+        "area": "Notifications",
+        "text": "The bell shows the viewer's own read state.",
+        "status": "published",
+        "source": "release:b26cfe99467cc19b"
       }
     }
   }
