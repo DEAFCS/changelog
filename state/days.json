@@ -3818,7 +3818,7 @@
     }
   },
   "2026-12-28": {
-    "revision": 1,
+    "revision": 2,
     "items": {
       "4a290d7c6d2d": {
         "type": "new",
@@ -3826,6 +3826,13 @@
         "text": "Group chats and group video calls for the phone app.",
         "status": "published",
         "source": "release:a1edbece009225fc"
+      },
+      "38f55a3563f5": {
+        "type": "new",
+        "area": "Chat",
+        "text": "One alert for several files sent at once.",
+        "status": "published",
+        "source": "release:ef3ed3ac0c796ad4"
       }
     }
   }

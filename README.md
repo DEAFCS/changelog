@@ -7,6 +7,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### New
 
 - **Chat:** Group chats and group video calls for the phone app.
+- **Chat:** One alert for several files sent at once.
 
 ## Patch Notes | December 17, 2026
 
