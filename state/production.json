@@ -1,8 +1,7 @@
 {
   "web": {
     "commit": "3003195305fc2807b295e1797f1b7dc9fdf8e8ab",
-    "since": null,
-    "unusableSince": "2026-12-29T06:31:15.373Z"
+    "since": "2026-12-29T11:31:16.552Z"
   },
   "api": {
     "commit": "f1501b9a2f9c3577036b90a0e719f3131ac70aa4",
@@ -11,7 +10,6 @@
   },
   "checkedOn": "2026-12-29",
   "alerted": [
-    "api: no usable answer for 30+ minutes",
-    "web: no usable answer for 30+ minutes"
+    "api: no usable answer for 30+ minutes"
   ]
 }
