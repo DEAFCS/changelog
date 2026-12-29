@@ -2,6 +2,12 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | December 30, 2026
+
+### Improved
+
+- **Matchmaking:** Season 2 starts each mode at 10,000 ELO and shares rematch adjustments in Duel and Wingman.
+
 ## Patch Notes | December 28, 2026
 
 ### New
@@ -249,38 +255,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 - **Accounts:** An expired login now signs you out cleanly instead of leaving notifications, friends and lobbies quietly failing.
 - **Profiles:** Avatars with the XMAS 2026 Frame show at full size again.
-
-## Patch Notes | November 27, 2026
-
-### New
-
-- **Matches:** Report a player now sits next to the scoreboard tabs.
-- **Support:** A dot on your profile menu shows when staff have replied to your support request.
-- **Chat:** Pin private conversations to the top of the chat bar and put them in your own order.
-- **Chat:** Pop out now opens the whole Chat Hub in its own window.
-- **Chat:** Right-click a private conversation to view the player's profile, or Team Chat to go to the team page.
-
-### Improved
-
-- **Profiles:** Supporters now show a heart on their avatar in player lists, leaderboards and matches.
-- **Profiles:** Career levels and Supporter hearts now sit on the same avatar corners everywhere, including party seats and match lineups on phones.
-- **Matches:** the captain crown has a little more room at the avatar's corner again.
-- **Profiles:** Supporters now have a rose hexagon heart badge that matches the Career level badge.
-- **Plus:** The DEAFCS Plus menu item shows how many days are left before a cancelled membership ends.
-- **Profiles:** Hovering a player's Title explains how it is earned.
-- **Career:** Shortened Locker texts show the full text in a tooltip.
-- **Chat:** The Chat Hub has more room for conversations, with every chat on the right-hand bar.
-- **Chat:** Click the open chat again on the right-hand bar to fold the Chat Hub.
-- **Chat:** The chat you have open is highlighted on the right-hand bar, in orange while the Chat Hub is pinned.
-
-### Fixed
-
-- **Leaderboards:** Career levels show on player avatars again in player lists and leaderboards.
-- **Leaderboards:** Career level badges now sit on the corner of the player's avatar.
-- **Leaderboards:** Career levels no longer go missing on some leaderboard rows after the page loads.
-- **Utility Library:** no error message on the practice server panel for players who cannot start a server
-- **Utility Library:** only verified players can join a practice server
-- **Profiles:** Your pinned Career stat shows at the top right of your profile again.
-- **Chat:** Opening a conversation from the right-hand bar no longer jumps to another room with unread messages.
 
 Older days are in [entries](entries).

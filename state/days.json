@@ -3870,5 +3870,17 @@
         "source": "release:b26cfe99467cc19b"
       }
     }
+  },
+  "2026-12-30": {
+    "revision": 1,
+    "items": {
+      "8a165dc48547": {
+        "type": "improved",
+        "area": "Matchmaking",
+        "text": "Season 2 starts each mode at 10,000 ELO and shares rematch adjustments in Duel and Wingman.",
+        "status": "published",
+        "source": "release:274c2f3be4da0c6b"
+      }
+    }
   }
 }
