@@ -9,5 +9,9 @@
     "since": null,
     "unusableSince": "2026-12-29T06:31:15.373Z"
   },
-  "checkedOn": "2026-12-29"
+  "checkedOn": "2026-12-29",
+  "alerted": [
+    "api: no usable answer for 30+ minutes",
+    "web: no usable answer for 30+ minutes"
+  ]
 }
