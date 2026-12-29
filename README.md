@@ -7,6 +7,7 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 ### Improved
 
 - **Matchmaking:** Season 2 starts each mode at 10,000 ELO and shares rematch adjustments in Duel and Wingman.
+- **Profiles:** Show Season 2 starting ratings and updated match ELO breakdowns.
 
 ## Patch Notes | December 28, 2026
 

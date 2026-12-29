@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "title": "Patch Notes | December 30, 2026",
       "summary": "",
       "sections": {
@@ -12,6 +12,10 @@
           {
             "area": "Matchmaking",
             "text": "Season 2 starts each mode at 10,000 ELO and shares rematch adjustments in Duel and Wingman."
+          },
+          {
+            "area": "Profiles",
+            "text": "Show Season 2 starting ratings and updated match ELO breakdowns."
           }
         ],
         "fixed": []
