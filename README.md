@@ -4,6 +4,10 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 
 ## Patch Notes | December 30, 2026
 
+### New
+
+- **Matches:** Aim maps use dedicated timing and free armor settings.
+
 ### Improved
 
 - **Matchmaking:** Season 2 starts each mode at 10,000 ELO and shares rematch adjustments in Duel and Wingman.

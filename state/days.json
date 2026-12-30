@@ -3872,7 +3872,7 @@
     }
   },
   "2026-12-30": {
-    "revision": 2,
+    "revision": 3,
     "items": {
       "8a165dc48547": {
         "type": "improved",
@@ -3887,6 +3887,13 @@
         "text": "Show Season 2 starting ratings and updated match ELO breakdowns.",
         "status": "published",
         "source": "release:0928f168aeb635a7"
+      },
+      "785f3de32dbf": {
+        "type": "new",
+        "area": "Matches",
+        "text": "Aim maps use dedicated timing and free armor settings.",
+        "status": "published",
+        "source": "release:50c03979d0b1804f"
       }
     }
   }
