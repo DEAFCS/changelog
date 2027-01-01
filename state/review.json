@@ -650,6 +650,20 @@
       "held": 2,
       "issue": 50,
       "issuedAt": "2026-12-31T17:41:14Z"
+    },
+    "84cdcd8b0d76f377": {
+      "date": "2027-01-01",
+      "verifiedAt": "2027-01-01T15:11:09Z",
+      "ranges": [
+        {
+          "side": "api",
+          "from": "fa1e86b38ca3832fce359f0ab9cb8351f3c1fd2a",
+          "to": "366d28f930a9a9f9900bf8e04034cda9ae0c301b"
+        }
+      ],
+      "held": 1,
+      "issue": 51,
+      "issuedAt": "2027-01-01T15:11:13Z"
     }
   }
 }
