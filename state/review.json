@@ -664,6 +664,20 @@
       "held": 1,
       "issue": 51,
       "issuedAt": "2027-01-01T15:11:13Z"
+    },
+    "f31740322c8a266b": {
+      "date": "2027-01-01",
+      "verifiedAt": "2027-01-01T22:01:11Z",
+      "ranges": [
+        {
+          "side": "api",
+          "from": "366d28f930a9a9f9900bf8e04034cda9ae0c301b",
+          "to": "db49bda422725288f82b58d786140638ff9a1fbf"
+        }
+      ],
+      "held": 1,
+      "issue": 52,
+      "issuedAt": "2027-01-01T22:01:15Z"
     }
   }
 }
