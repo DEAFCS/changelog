@@ -2,6 +2,12 @@
 
 DEAFCS patch notes: new features, improvements and fixes, newest first. They also appear on the DEAFCS Changelog page (Info, then Changelog).
 
+## Patch Notes | January 2, 2027
+
+### New
+
+- **Notifications:** A switch of its own for tournament chat, and muting one of them.
+
 ## Patch Notes | December 30, 2026
 
 ### New
@@ -237,28 +243,5 @@ DEAFCS patch notes: new features, improvements and fixes, newest first. They als
 - **Profiles:** The Title tooltip in the profile header shows how the Title is earned again.
 - **Matchmaking:** Region settings are fully translated into Russian and Ukrainian, with clearer wording.
 - **Profiles:** Inventory shows in your language in the menu and on profiles.
-
-## Patch Notes | November 28, 2026
-
-### New
-
-- **Tournaments:** Participation rewards and rewards for places beyond the top 3 are shown on the tournament page.
-- **Tournaments:** Tournaments can reward every player who plays, plus Coins and items for places beyond the top 3.
-- **Tournaments:** XMAS 2026 exclusive frame, banner and background for the XMAS 5v5 Random Cup.
-
-### Improved
-
-- **Profiles:** Opening duel stats load faster.
-- **Tournaments:** Tournament pages load faster.
-- **Tournaments:** New Tournament Awards and Final Standing design with prizes, Coins and items per place.
-- **Tournaments:** Registration now tells you exactly why you can't join, like a missing verification, an ELO limit or when your ban ends.
-- **Tournaments:** Click a cosmetic reward to see a large preview of it.
-- **Tournaments:** The registration panel now shows the exact reason you can't join, including when your ban ends in your local time.
-- **Profiles:** The XMAS 2026 Frame is slimmer and no longer covers neighbouring players.
-
-### Fixed
-
-- **Accounts:** An expired login now signs you out cleanly instead of leaving notifications, friends and lobbies quietly failing.
-- **Profiles:** Avatars with the XMAS 2026 Frame show at full size again.
 
 Older days are in [entries](entries).

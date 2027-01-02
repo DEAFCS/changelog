@@ -3896,5 +3896,17 @@
         "source": "release:50c03979d0b1804f"
       }
     }
+  },
+  "2027-01-02": {
+    "revision": 1,
+    "items": {
+      "7b6710acff67": {
+        "type": "new",
+        "area": "Notifications",
+        "text": "A switch of its own for tournament chat, and muting one of them.",
+        "status": "published",
+        "source": "release:dcf5b62389c17de6"
+      }
+    }
   }
 }

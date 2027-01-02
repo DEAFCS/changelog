@@ -1,0 +1,21 @@
+{
+  "month": "2027-01",
+  "days": [
+    {
+      "date": "2027-01-02",
+      "revision": 1,
+      "title": "Patch Notes | January 2, 2027",
+      "summary": "",
+      "sections": {
+        "new": [
+          {
+            "area": "Notifications",
+            "text": "A switch of its own for tournament chat, and muting one of them."
+          }
+        ],
+        "improved": [],
+        "fixed": []
+      }
+    }
+  ]
+}
